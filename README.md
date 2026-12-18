@@ -57,41 +57,6 @@ Docker · Kubernetes · Git · GitHub · GitHub Actions · n8n · Jira · Agile/
   <img src="https://skillicons.dev/icons?i=php,laravel,python,fastapi,js,react,nodejs,java,c,cpp,html,css,mysql,postgres,mongodb,redis,docker,kubernetes,git,github,bash&perline=7" alt="Technology icons" />
 </p>
 
-## Selected Work
-
-### YOPY — Growing Brighter Together
-
-A child-focused educational and digital-safety platform designed around emotional awareness, safe interaction, and parent visibility.
-
-- Built with PHP, JavaScript, Bootstrap, and MySQL using an MVC structure.
-- Implemented role-aware access and child/parent experiences.
-- Applied security testing and remediation practices covering SQL injection, XSS, CSRF, brute force, and privilege-escalation risks.
-- Established a test suite spanning **258 test cases** across PHPUnit, Jest, and pytest, with **94.6% statement coverage**.
-- Uses deterministic, rule-based decision logic; no external ML or LLM service.
-
-### Secure Authentication — Go
-
-A self-managed authentication system built with Go and PostgreSQL, emphasizing password security and defensive defaults.
-
-- Argon2id password hashing and a password blocklist check.
-- Containerized PostgreSQL development environment.
-- Focus on secure implementation, testability, and standards-informed design.
-
-### GitGogh / StarryHub
-
-An open-source visual discovery and developer platform combining a project feed with developer-oriented workflows.
-
-- MERN architecture: React, Node.js/Express, and MongoDB.
-- Local-first development approach with Docker.
-- Focus on project presentation, community interaction, and moderation workflows.
-
-### Cryptanalysis Toolkit
-
-A Python command-line toolkit for classical cryptanalysis and cipher-solving workflows.
-
-- Focus on reproducible command-line usage, explicit uncertainty, and evidence-based candidate evaluation.
-- Includes classical cipher techniques and layered-cipher analysis.
-
 ## The 13-Project Collection
 
 Alongside my individual engineering work, I am developing a long-term collection of **13 independent projects inspired by the zodiac**. Each project will have its own concept, technical purpose, and visual identity, while contributing to a shared creative universe.
@@ -159,9 +124,7 @@ Contributed to a customer-survey and feedback automation system.
   <img src="https://streak-stats.demolab.com?user=Rayenbouzaien&hide_border=true&background=0B1220&ring=7DD3FC&fire=A78BFA&currStreakLabel=7DD3FC&sideLabels=DCE7F3&dates=94A3B8" alt="GitHub contribution streak" />
 </div>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Rayenbouzaien&bg_color=0B1220&color=DCE7F3&line=7DD3FC&point=A78BFA&area=true&hide_border=true" alt="GitHub contribution activity graph" />
-</div>
+> **Contribution activity:** GitHub's native contribution calendar is available on the profile page below the README. The external graph embed was removed because its public Vercel deployment is currently unavailable; it should not be presented as a working component until a dependable replacement is tested.
 
 ## Education & Languages
 
@@ -169,12 +132,28 @@ Contributed to a customer-survey and feedback automation system.
 Licence in Computer Science — Software Engineering and Information Systems  
 2025–2027 · Expected graduation: June 2027
 
-| Language | Level |
-|---|---|
-| Arabic | Native |
-| French | C1 |
-| English | C1 |
-| Italian | A2 |
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <strong>🇹🇳 Arabic</strong><br />
+      <sub>Native</sub>
+    </td>
+    <td align="center" width="50%">
+      <strong>🇫🇷 French</strong><br />
+      <sub>C1 · Advanced</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <strong>🇬🇧 English</strong><br />
+      <sub>C1 · Advanced</sub>
+    </td>
+    <td align="center" width="50%">
+      <strong>🇮🇹 Italian</strong><br />
+      <sub>A2 · Elementary</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
