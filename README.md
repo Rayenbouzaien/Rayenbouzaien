@@ -92,6 +92,21 @@ A Python command-line toolkit for classical cryptanalysis and cipher-solving wor
 - Focus on reproducible command-line usage, explicit uncertainty, and evidence-based candidate evaluation.
 - Includes classical cipher techniques and layered-cipher analysis.
 
+## The 13-Project Collection
+
+Alongside my individual engineering work, I am developing a long-term collection of **13 independent projects inspired by the zodiac**. Each project will have its own concept, technical purpose, and visual identity, while contributing to a shared creative universe.
+
+**Virgo** is the first project in the collection. **Taurus** is planned as a future project, with the remaining concepts developed progressively.
+
+<details>
+<summary>Explore the 13 project concepts</summary>
+
+Aries · Taurus · Didymoi · Cancer · Leo · Virgo · Libra · Scorpio · Sagittarius · Capricorn · Aquarius · Pisces · Ophiuchus
+
+</details>
+
+This collection is a long-term initiative: the projects will be introduced as they become real, documented, and ready to share. The list represents the planned scope, not 13 completed projects.
+
 ## Experience
 
 ### L'Épi d'Or — GRC Documentation & Architecture Intern
