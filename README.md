@@ -14,14 +14,13 @@
 
 ## About
 
-Computer Science student at **École Supérieure des Sciences et de la Technologie (ESST), Hammam Sousse**, focused on cybersecurity, software engineering, and automation.
+Third-year Computer Science student at **École Supérieure des Sciences et de la Technologie (ESST), Hammam Sousse**, specializing in Software Engineering and Information Systems.
 
-I work across application development and security, with an interest in connecting secure software design, infrastructure, and operational security. My current priorities include **GRC and security operations**, secure development, networking, and automation.
+My CV documents experience in **GRC documentation and architecture** and **software development**, alongside technical skills in cybersecurity, networking, automation, and application development.
 
 - 🎓 Licence in Computer Science — Software Engineering and Information Systems (**2025–2027**, expected June 2027)
-- 🛡️ Cybersecurity practice through hands-on labs, security projects, and TryHackMe
-- ⚙️ Interested in security automation, orchestration, and reliable software systems
-- 🧪 Prefer evidence-based engineering: tests, documented decisions, and reproducible environments
+- 🛡️ TryHackMe profile: **Global Top 3%**
+- 🏆 First Prize — Vecn'a Algorithm 2.0 Hackathon, 2026
 
 ## Technical Focus
 
@@ -152,5 +151,4 @@ Licence in Computer Science — Software Engineering and Information Systems
 ---
 
 <div align="center">
-  <sub>Building secure, useful, and well-engineered systems — one iteration at a time.</sub>
 </div>
