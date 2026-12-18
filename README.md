@@ -124,7 +124,17 @@ Contributed to a customer-survey and feedback automation system.
   <img src="https://streak-stats.demolab.com?user=Rayenbouzaien&hide_border=true&background=0B1220&ring=7DD3FC&fire=A78BFA&currStreakLabel=7DD3FC&sideLabels=DCE7F3&dates=94A3B8" alt="GitHub contribution streak" />
 </div>
 
-> **Contribution activity:** GitHub's native contribution calendar is available on the profile page below the README. The external graph embed was removed because its public Vercel deployment is currently unavailable; it should not be presented as a working component until a dependable replacement is tested.
+### Contribution Graph
+
+The graph below is generated and maintained by this repository's GitHub Actions workflow.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./dist/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./dist/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution activity graph" src="./dist/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
 
 ## Education & Languages
 
@@ -132,28 +142,12 @@ Contributed to a customer-survey and feedback automation system.
 Licence in Computer Science — Software Engineering and Information Systems  
 2025–2027 · Expected graduation: June 2027
 
-<table align="center">
-  <tr>
-    <td align="center" width="50%">
-      <strong>🇹🇳 Arabic</strong><br />
-      <sub>Native</sub>
-    </td>
-    <td align="center" width="50%">
-      <strong>🇫🇷 French</strong><br />
-      <sub>C1 · Advanced</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <strong>🇬🇧 English</strong><br />
-      <sub>C1 · Advanced</sub>
-    </td>
-    <td align="center" width="50%">
-      <strong>🇮🇹 Italian</strong><br />
-      <sub>A2 · Elementary</sub>
-    </td>
-  </tr>
-</table>
+| Language | Proficiency |
+|:--|:--|
+| 🇹🇳 **Arabic** | Native |
+| 🇫🇷 **French** | C1 · Advanced |
+| 🇬🇧 **English** | C1 · Advanced |
+| 🇮🇹 **Italian** | A2 · Elementary |
 
 ---
 
