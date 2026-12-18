@@ -120,7 +120,7 @@ Contributed to a customer-survey and feedback automation system.
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Rayenbouzaien&hide_border=true&background=0B1220&ring=7DD3FC&fire=A78BFA&currStreakLabel=7DD3FC&sideLabels=DCE7F3&dates=94A3B8" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=Rayenbouzaien&hide_border=true&background=0B1220&ring=7DD3FC&fire=A78BFA&currStreakNum=EAF6FF&currStreakLabel=7DD3FC&sideLabels=DCE7F3&dates=94A3B8" alt="GitHub contribution streak" />
 </div>
 
 ### Contribution Graph
