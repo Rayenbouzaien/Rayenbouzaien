@@ -71,6 +71,8 @@ Aries · Taurus · Didymoi · Cancer · Leo · Virgo · Libra · Scorpio · Sagi
 
 This collection is a long-term initiative: the projects will be introduced as they become real, documented, and ready to share. The list represents the planned scope, not 13 completed projects.
 
+The [global project registry](./PROJECT-ECOSYSTEM.md) records confirmed project identities, known purposes, knowledge ownership, and unresolved gaps. It deliberately does not guess project-to-repository mappings or undocumented purposes.
+
 ## Experience
 
 ### L'Épi d'Or — GRC Documentation & Architecture Intern
