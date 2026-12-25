@@ -3,6 +3,7 @@ import html
 import json
 import os
 import urllib.request
+from zoneinfo import ZoneInfo
 
 LOGIN = "Rayenbouzaien"
 TOKEN = os.environ["GITHUB_TOKEN"]
@@ -146,7 +147,7 @@ def generate_stats(user, contribution):
     ]
     parts = svg_start(500, 220, "GitHub statistics")
     parts.append(text(24, 34, "GITHUB STATISTICS", 15, CYAN, 700))
-    parts.append(text(476, 34, f"YEAR {YEAR}", 11, MUTED, 600, "end"))
+    parts.append(text(476, 34, "ACCOUNT + 365D ACTIVITY", 10, MUTED, 600, "end"))
     for index, (label, value) in enumerate(values):
         column = index % 2
         row = index // 2
@@ -203,10 +204,10 @@ def generate_streak(contribution):
         for day in week["contributionDays"]
     ]
     current, longest = streak_lengths(days)
-    today = dt.datetime.now(dt.timezone.utc)
+    today = dt.datetime.now(ZoneInfo("Africa/Tunis"))
     parts = svg_start(1000, 156, "GitHub contribution streak")
     parts.append(text(28, 35, "CONTRIBUTION STREAK", 15, CYAN, 700))
-    parts.append(text(972, 35, f"UPDATED {today:%Y-%m-%d %H:%M} UTC", 10, MUTED, 600, "end"))
+    parts.append(text(972, 35, f"UPDATED {today:%Y-%m-%d %H:%M} TUNIS", 10, MUTED, 600, "end"))
     metrics = [
         ("CURRENT STREAK", f"{current} days", CYAN),
         ("LONGEST STREAK", f"{longest} days", VIOLET),
