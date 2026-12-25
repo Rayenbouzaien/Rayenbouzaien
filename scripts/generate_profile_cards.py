@@ -102,7 +102,7 @@ def write_svg(path, parts):
         output.write("\n".join(parts) + "\n")
 
 def fetch_logo(slug, color):
-    url = f"https://cdn.simpleicons.org/{slug}/{color.lstrip('#')}"
+    url = f"https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/{slug}.svg"
     request = urllib.request.Request(url, headers={"User-Agent": "Rayenbouzaien-profile-cards"})
     with urllib.request.urlopen(request, timeout=20) as response:
         source = response.read().decode("utf-8")
