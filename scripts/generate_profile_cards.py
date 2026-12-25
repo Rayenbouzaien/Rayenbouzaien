@@ -138,7 +138,7 @@ def generate_stats(user, contribution):
         ("STARS EARNED", total_stars),
         ("FORKS", total_forks),
         ("FOLLOWERS", user["followers"]["totalCount"]),
-        ("COMMITS THIS YEAR", contribution["totalCommitContributions"]),
+        ("COMMITS · LAST 365 DAYS", contribution["totalCommitContributions"]),
         ("PULL REQUESTS", contribution["totalPullRequestContributions"]),
         ("ISSUES", contribution["totalIssueContributions"]),
         ("CODE REVIEWS", contribution["totalPullRequestReviewContributions"]),
@@ -184,9 +184,8 @@ def streak_lengths(days):
             longest = max(longest, running)
         else:
             running = 0
-    today = dt.datetime.now(dt.timezone.utc).date()
     by_date = {dt.date.fromisoformat(day["date"]): day["contributionCount"] for day in days}
-    cursor = today
+    cursor = max(by_date)
     if by_date.get(cursor, 0) == 0:
         cursor -= dt.timedelta(days=1)
     current = 0
