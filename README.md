@@ -117,12 +117,12 @@ Contributed to a customer-survey and feedback automation system.
 ## GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Rayenbouzaien&show_icons=true&hide_border=true&bg_color=0B1220&title_color=7DD3FC&text_color=DCE7F3&icon_color=A78BFA&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rayenbouzaien&layout=compact&hide_border=true&bg_color=0B1220&title_color=7DD3FC&text_color=DCE7F3" alt="Most used programming languages" />
+  <img height="220" src="./dist/github-stats.svg" alt="GitHub statistics generated from live account data" />
+  <img height="220" src="./dist/top-languages.svg" alt="Most-used languages across owned public repositories" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Rayenbouzaien&hide_border=true&background=0B1220&ring=7DD3FC&fire=A78BFA&currStreakNum=EAF6FF&currStreakLabel=7DD3FC&sideNums=EAF6FF&sideLabels=DCE7F3&dates=94A3B8" alt="GitHub contribution streak" />
+  <img src="./dist/contribution-streak.svg" alt="Contribution streak calculated from the GitHub contribution calendar" />
 </div>
 
 ### Contribution Graph
