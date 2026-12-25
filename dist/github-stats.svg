@@ -1,26 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="220" viewBox="0 0 500 220" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="286" viewBox="0 0 620 286" role="img" aria-labelledby="title desc">
 <title id="title">GitHub statistics</title>
 <desc id="desc">Live account data for GitHub user Rayenbouzaien, generated from the GitHub GraphQL API.</desc>
-<defs><linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7DD3FC"/><stop offset="1" stop-color="#A78BFA"/></linearGradient></defs>
-<rect width="500" height="220" rx="14" fill="#0B1220" stroke="#26384D"/>
-<text x="24" y="34" fill="#7DD3FC" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" text-anchor="start">GITHUB STATISTICS</text>
-<text x="476" y="34" fill="#94A3B8" font-family="Segoe UI,Arial,sans-serif" font-size="10" font-weight="600" text-anchor="end">ACCOUNT + 365D ACTIVITY</text>
-<text x="24" y="70" fill="#DCE7F3" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">8</text>
-<text x="24" y="85" fill="#94A3B8" font-family="Segoe UI,Arial,sans-serif" font-size="9" font-weight="600" text-anchor="start">PUBLIC REPOSITORIES</text>
-<text x="262" y="70" fill="#DCE7F3" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">6</text>
-<text x="262" y="85" fill="#94A3B8" font-family="Segoe UI,Arial,sans-serif" font-size="9" font-weight="600" text-anchor="start">STARS EARNED</text>
-<text x="24" y="107" fill="#DCE7F3" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">1</text>
-<text x="24" y="122" fill="#94A3B8" font-family="Segoe UI,Arial,sans-serif" font-size="9" font-weight="600" text-anchor="start">FORKS</text>
-<text x="262" y="107" fill="#DCE7F3" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">10</text>
-<text x="262" y="122" fill="#94A3B8" font-family="Segoe UI,Arial,sans-serif" font-size="9" font-weight="600" text-anchor="start">FOLLOWERS</text>
-<text x="24" y="144" fill="#DCE7F3" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">739</text>
-<text x="24" y="159" fill="#94A3B8" font-family="Segoe UI,Arial,sans-serif" font-size="9" font-weight="600" text-anchor="start">COMMITS · LAST 365 DAYS</text>
-<text x="262" y="144" fill="#DCE7F3" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">38</text>
-<text x="262" y="159" fill="#94A3B8" font-family="Segoe UI,Arial,sans-serif" font-size="9" font-weight="600" text-anchor="start">PULL REQUESTS</text>
-<text x="24" y="181" fill="#DCE7F3" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">25</text>
-<text x="24" y="196" fill="#94A3B8" font-family="Segoe UI,Arial,sans-serif" font-size="9" font-weight="600" text-anchor="start">ISSUES</text>
-<text x="262" y="181" fill="#DCE7F3" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">1</text>
-<text x="262" y="196" fill="#94A3B8" font-family="Segoe UI,Arial,sans-serif" font-size="9" font-weight="600" text-anchor="start">CODE REVIEWS</text>
-<rect x="24" y="194" width="452" height="3" rx="1.5" fill="#26384D"/>
-<rect x="24" y="194" width="220" height="3" rx="1.5" fill="url(#accent)"/>
+<defs><linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7DD3FC"/><stop offset="1" stop-color="#B9A3FF"/></linearGradient></defs>
+<rect width="620" height="286" rx="18" fill="#0B1220" stroke="#2B4059"/>
+<text x="28" y="38" fill="#F1F5F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="750" text-anchor="start" letter-spacing="0.1">GITHUB STATISTICS</text>
+<text x="592" y="37" fill="#A9B8CA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="650" text-anchor="end" letter-spacing="0.1">ACCOUNT OVERVIEW</text>
+<rect x="28" y="52" width="564" height="2" rx="1" fill="url(#accent)"/>
+<rect x="28" y="68" width="270" height="41" rx="10" fill="#111D2E" stroke="#2B4059"/>
+<rect x="37" y="75" width="27" height="27" rx="9" fill="#7DD3FC" fill-opacity="0.14" stroke="#7DD3FC" stroke-opacity="0.45"/>
+<text x="50.5" y="92.5" fill="#7DD3FC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="800" text-anchor="middle" letter-spacing="0.1">R</text>
+<text x="76" y="94" fill="#F1F5F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="750" text-anchor="start" letter-spacing="0.1">8</text>
+<text x="282" y="92" fill="#A9B8CA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9" font-weight="700" text-anchor="end" letter-spacing="0.1">REPOSITORIES</text>
+<rect x="314" y="68" width="270" height="41" rx="10" fill="#111D2E" stroke="#2B4059"/>
+<rect x="323" y="75" width="27" height="27" rx="9" fill="#FBBF24" fill-opacity="0.14" stroke="#FBBF24" stroke-opacity="0.45"/>
+<text x="336.5" y="92.5" fill="#FBBF24" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="800" text-anchor="middle" letter-spacing="0.1">★</text>
+<text x="362" y="94" fill="#F1F5F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="750" text-anchor="start" letter-spacing="0.1">6</text>
+<text x="568" y="92" fill="#A9B8CA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9" font-weight="700" text-anchor="end" letter-spacing="0.1">STARS EARNED</text>
+<rect x="28" y="117" width="270" height="41" rx="10" fill="#111D2E" stroke="#2B4059"/>
+<rect x="37" y="124" width="27" height="27" rx="9" fill="#B9A3FF" fill-opacity="0.14" stroke="#B9A3FF" stroke-opacity="0.45"/>
+<text x="50.5" y="141.5" fill="#B9A3FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="800" text-anchor="middle" letter-spacing="0.1">⑂</text>
+<text x="76" y="143" fill="#F1F5F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="750" text-anchor="start" letter-spacing="0.1">1</text>
+<text x="282" y="141" fill="#A9B8CA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9" font-weight="700" text-anchor="end" letter-spacing="0.1">FORKS</text>
+<rect x="314" y="117" width="270" height="41" rx="10" fill="#111D2E" stroke="#2B4059"/>
+<rect x="323" y="124" width="27" height="27" rx="9" fill="#86EFAC" fill-opacity="0.14" stroke="#86EFAC" stroke-opacity="0.45"/>
+<text x="336.5" y="141.5" fill="#86EFAC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="800" text-anchor="middle" letter-spacing="0.1">◎</text>
+<text x="362" y="143" fill="#F1F5F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="750" text-anchor="start" letter-spacing="0.1">10</text>
+<text x="568" y="141" fill="#A9B8CA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9" font-weight="700" text-anchor="end" letter-spacing="0.1">FOLLOWERS</text>
+<rect x="28" y="166" width="270" height="41" rx="10" fill="#111D2E" stroke="#2B4059"/>
+<rect x="37" y="173" width="27" height="27" rx="9" fill="#7DD3FC" fill-opacity="0.14" stroke="#7DD3FC" stroke-opacity="0.45"/>
+<text x="50.5" y="190.5" fill="#7DD3FC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="800" text-anchor="middle" letter-spacing="0.1">C</text>
+<text x="76" y="192" fill="#F1F5F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="750" text-anchor="start" letter-spacing="0.1">740</text>
+<text x="282" y="190" fill="#A9B8CA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9" font-weight="700" text-anchor="end" letter-spacing="0.1">COMMITS · 365 DAYS</text>
+<rect x="314" y="166" width="270" height="41" rx="10" fill="#111D2E" stroke="#2B4059"/>
+<rect x="323" y="173" width="27" height="27" rx="9" fill="#B9A3FF" fill-opacity="0.14" stroke="#B9A3FF" stroke-opacity="0.45"/>
+<text x="336.5" y="190.5" fill="#B9A3FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="800" text-anchor="middle" letter-spacing="0.1">PR</text>
+<text x="362" y="192" fill="#F1F5F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="750" text-anchor="start" letter-spacing="0.1">38</text>
+<text x="568" y="190" fill="#A9B8CA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9" font-weight="700" text-anchor="end" letter-spacing="0.1">PULL REQUESTS</text>
+<rect x="28" y="215" width="270" height="41" rx="10" fill="#111D2E" stroke="#2B4059"/>
+<rect x="37" y="222" width="27" height="27" rx="9" fill="#86EFAC" fill-opacity="0.14" stroke="#86EFAC" stroke-opacity="0.45"/>
+<text x="50.5" y="239.5" fill="#86EFAC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="800" text-anchor="middle" letter-spacing="0.1">#</text>
+<text x="76" y="241" fill="#F1F5F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="750" text-anchor="start" letter-spacing="0.1">25</text>
+<text x="282" y="239" fill="#A9B8CA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9" font-weight="700" text-anchor="end" letter-spacing="0.1">ISSUES</text>
+<rect x="314" y="215" width="270" height="41" rx="10" fill="#111D2E" stroke="#2B4059"/>
+<rect x="323" y="222" width="27" height="27" rx="9" fill="#FBBF24" fill-opacity="0.14" stroke="#FBBF24" stroke-opacity="0.45"/>
+<text x="336.5" y="239.5" fill="#FBBF24" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="800" text-anchor="middle" letter-spacing="0.1">✓</text>
+<text x="362" y="241" fill="#F1F5F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="750" text-anchor="start" letter-spacing="0.1">1</text>
+<text x="568" y="239" fill="#A9B8CA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9" font-weight="700" text-anchor="end" letter-spacing="0.1">CODE REVIEWS</text>
+<text x="28" y="273" fill="#A9B8CA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="500" text-anchor="start" letter-spacing="0.1">Live data · owned public repositories · rolling 365-day activity</text>
 </svg>

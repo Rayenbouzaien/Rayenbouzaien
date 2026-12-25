@@ -1,32 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="220" viewBox="0 0 500 220" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="286" viewBox="0 0 620 286" role="img" aria-labelledby="title desc">
 <title id="title">Most used programming languages</title>
 <desc id="desc">Live account data for GitHub user Rayenbouzaien, generated from the GitHub GraphQL API.</desc>
-<defs><linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7DD3FC"/><stop offset="1" stop-color="#A78BFA"/></linearGradient></defs>
-<rect width="500" height="220" rx="14" fill="#0B1220" stroke="#26384D"/>
-<text x="24" y="34" fill="#7DD3FC" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" text-anchor="start">MOST USED LANGUAGES</text>
-<text x="24" y="68" fill="#DCE7F3" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="start">JavaScript</text>
-<text x="476" y="68" fill="#94A3B8" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="600" text-anchor="end">33.0%</text>
-<rect x="24" y="75" width="452" height="5" rx="2.5" fill="#111D2E"/>
-<rect x="24" y="75" width="148.94" height="5" rx="2.5" fill="#F1E05A"/>
-<text x="24" y="92" fill="#DCE7F3" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="start">Python</text>
-<text x="476" y="92" fill="#94A3B8" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="600" text-anchor="end">25.3%</text>
-<rect x="24" y="99" width="452" height="5" rx="2.5" fill="#111D2E"/>
-<rect x="24" y="99" width="114.57" height="5" rx="2.5" fill="#3572A5"/>
-<text x="24" y="116" fill="#DCE7F3" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="start">PHP</text>
-<text x="476" y="116" fill="#94A3B8" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="600" text-anchor="end">20.2%</text>
-<rect x="24" y="123" width="452" height="5" rx="2.5" fill="#111D2E"/>
-<rect x="24" y="123" width="91.26" height="5" rx="2.5" fill="#4F5D95"/>
-<text x="24" y="140" fill="#DCE7F3" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="start">CSS</text>
-<text x="476" y="140" fill="#94A3B8" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="600" text-anchor="end">12.2%</text>
-<rect x="24" y="147" width="452" height="5" rx="2.5" fill="#111D2E"/>
-<rect x="24" y="147" width="55.26" height="5" rx="2.5" fill="#563D7C"/>
-<text x="24" y="164" fill="#DCE7F3" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="start">HTML</text>
-<text x="476" y="164" fill="#94A3B8" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="600" text-anchor="end">3.4%</text>
-<rect x="24" y="171" width="452" height="5" rx="2.5" fill="#111D2E"/>
-<rect x="24" y="171" width="15.22" height="5" rx="2.5" fill="#E34C26"/>
-<text x="24" y="188" fill="#DCE7F3" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="start">TypeScript</text>
-<text x="476" y="188" fill="#94A3B8" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="600" text-anchor="end">2.8%</text>
-<rect x="24" y="195" width="452" height="5" rx="2.5" fill="#111D2E"/>
-<rect x="24" y="195" width="12.88" height="5" rx="2.5" fill="#3178C6"/>
-<text x="24" y="204" fill="#94A3B8" font-family="Segoe UI,Arial,sans-serif" font-size="9" font-weight="400" text-anchor="start">Based on language bytes across owned public, non-fork repositories</text>
+<defs><linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7DD3FC"/><stop offset="1" stop-color="#B9A3FF"/></linearGradient></defs>
+<rect width="620" height="286" rx="18" fill="#0B1220" stroke="#2B4059"/>
+<text x="28" y="38" fill="#F1F5F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="750" text-anchor="start" letter-spacing="0.1">MOST USED LANGUAGES</text>
+<text x="592" y="37" fill="#A9B8CA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="650" text-anchor="end" letter-spacing="0.1">TOP 6 BY CODE SIZE</text>
+<rect x="28" y="52" width="564" height="2" rx="1" fill="url(#accent)"/>
+<rect x="29" y="65" width="22" height="22" rx="9" fill="#F1E05A" fill-opacity="0.14" stroke="#F1E05A" stroke-opacity="0.45"/>
+<text x="40.0" y="80.0" fill="#F1E05A" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="800" text-anchor="middle" letter-spacing="0.1">JS</text>
+<text x="62" y="82" fill="#F1F5F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="650" text-anchor="start" letter-spacing="0.1">JavaScript</text>
+<text x="590" y="82" fill="#F1F5F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="end" letter-spacing="0.1">33.0%</text>
+<rect x="62" y="88" width="528" height="5" rx="2.5" fill="#142238"/>
+<rect x="62" y="88" width="173.98" height="5" rx="2.5" fill="#F1E05A"/>
+<rect x="29" y="94" width="22" height="22" rx="9" fill="#3572A5" fill-opacity="0.14" stroke="#3572A5" stroke-opacity="0.45"/>
+<text x="40.0" y="109.0" fill="#3572A5" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="800" text-anchor="middle" letter-spacing="0.1">Py</text>
+<text x="62" y="111" fill="#F1F5F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="650" text-anchor="start" letter-spacing="0.1">Python</text>
+<text x="590" y="111" fill="#F1F5F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="end" letter-spacing="0.1">25.3%</text>
+<rect x="62" y="117" width="528" height="5" rx="2.5" fill="#142238"/>
+<rect x="62" y="117" width="133.83" height="5" rx="2.5" fill="#3572A5"/>
+<rect x="29" y="123" width="22" height="22" rx="9" fill="#8993BE" fill-opacity="0.14" stroke="#8993BE" stroke-opacity="0.45"/>
+<text x="40.0" y="138.0" fill="#8993BE" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="800" text-anchor="middle" letter-spacing="0.1">php</text>
+<text x="62" y="140" fill="#F1F5F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="650" text-anchor="start" letter-spacing="0.1">PHP</text>
+<text x="590" y="140" fill="#F1F5F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="end" letter-spacing="0.1">20.2%</text>
+<rect x="62" y="146" width="528" height="5" rx="2.5" fill="#142238"/>
+<rect x="62" y="146" width="106.61" height="5" rx="2.5" fill="#8993BE"/>
+<rect x="29" y="152" width="22" height="22" rx="9" fill="#563D7C" fill-opacity="0.14" stroke="#563D7C" stroke-opacity="0.45"/>
+<text x="40.0" y="167.0" fill="#563D7C" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="800" text-anchor="middle" letter-spacing="0.1">3</text>
+<text x="62" y="169" fill="#F1F5F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="650" text-anchor="start" letter-spacing="0.1">CSS</text>
+<text x="590" y="169" fill="#F1F5F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="end" letter-spacing="0.1">12.2%</text>
+<rect x="62" y="175" width="528" height="5" rx="2.5" fill="#142238"/>
+<rect x="62" y="175" width="64.55" height="5" rx="2.5" fill="#563D7C"/>
+<rect x="29" y="181" width="22" height="22" rx="9" fill="#E34C26" fill-opacity="0.14" stroke="#E34C26" stroke-opacity="0.45"/>
+<text x="40.0" y="196.0" fill="#E34C26" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="800" text-anchor="middle" letter-spacing="0.1">5</text>
+<text x="62" y="198" fill="#F1F5F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="650" text-anchor="start" letter-spacing="0.1">HTML</text>
+<text x="590" y="198" fill="#F1F5F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="end" letter-spacing="0.1">3.4%</text>
+<rect x="62" y="204" width="528" height="5" rx="2.5" fill="#142238"/>
+<rect x="62" y="204" width="17.78" height="5" rx="2.5" fill="#E34C26"/>
+<rect x="29" y="210" width="22" height="22" rx="9" fill="#3178C6" fill-opacity="0.14" stroke="#3178C6" stroke-opacity="0.45"/>
+<text x="40.0" y="225.0" fill="#3178C6" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="800" text-anchor="middle" letter-spacing="0.1">TS</text>
+<text x="62" y="227" fill="#F1F5F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="650" text-anchor="start" letter-spacing="0.1">TypeScript</text>
+<text x="590" y="227" fill="#F1F5F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="end" letter-spacing="0.1">2.8%</text>
+<rect x="62" y="233" width="528" height="5" rx="2.5" fill="#142238"/>
+<rect x="62" y="233" width="15.05" height="5" rx="2.5" fill="#3178C6"/>
+<text x="28" y="268" fill="#A9B8CA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="500" text-anchor="start" letter-spacing="0.1">Language byte totals · owned public, non-fork repositories</text>
 </svg>
