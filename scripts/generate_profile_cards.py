@@ -61,7 +61,7 @@ query($login: String!, $from: DateTime!, $to: DateTime!, $after: String) {
       nodes {
         stargazerCount
         forkCount
-        languages(first: 10) {
+        languages(first: 100) {
           edges { size node { name } }
         }
       }
