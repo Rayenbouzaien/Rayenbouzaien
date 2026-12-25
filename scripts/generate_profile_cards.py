@@ -39,11 +39,12 @@ QUERY = """
 query($login: String!, $from: DateTime!, $to: DateTime!, $after: String) {
   user(login: $login) {
     followers { totalCount }
-    contributionsCollection(from: $from, to: $to, includePrivateContributions: true) {
+    contributionsCollection(from: $from, to: $to) {
       totalCommitContributions
       totalPullRequestContributions
       totalIssueContributions
       totalPullRequestReviewContributions
+      restrictedContributionsCount
       contributionCalendar {
         totalContributions
         weeks {
