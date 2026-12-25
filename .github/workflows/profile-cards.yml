@@ -12,6 +12,10 @@ on:
       - "scripts/generate_profile_cards.py"
       - ".github/workflows/profile-cards.yml"
 
+concurrency:
+  group: profile-assets
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
