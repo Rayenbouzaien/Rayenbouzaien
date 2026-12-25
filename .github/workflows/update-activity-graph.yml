@@ -11,6 +11,10 @@ on:
       - "README.md"
       - ".github/workflows/update-activity-graph.yml"
 
+concurrency:
+  group: profile-assets
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
