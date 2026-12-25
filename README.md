@@ -117,12 +117,15 @@ Contributed to a customer-survey and feedback automation system.
 ## GitHub Activity
 
 <div align="center">
-  <img width="49%" src="./dist/github-stats.svg" alt="GitHub statistics generated from live account data" />
-  <img width="49%" src="./dist/top-languages.svg" alt="Most-used languages across owned public repositories" />
+  <img width="100%" src="./dist/github-stats.svg" alt="GitHub account statistics generated from live account data" />
 </div>
 
 <div align="center">
-  <img width="100%" src="./dist/contribution-streak.svg" alt="Contribution streak calculated from the GitHub contribution calendar" />
+  <img width="100%" src="./dist/top-languages.svg" alt="Most-used programming languages calculated from owned public repositories" />
+</div>
+
+<div align="center">
+  <img width="100%" src="./dist/contribution-streak.svg" alt="Current and longest contribution streak, plus yearly contributions, calculated from the GitHub contribution calendar" />
 </div>
 
 ### Contribution Graph
