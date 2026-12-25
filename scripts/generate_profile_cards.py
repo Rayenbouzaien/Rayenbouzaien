@@ -10,19 +10,21 @@ TOKEN = os.environ["GITHUB_TOKEN"]
 API = "https://api.github.com/graphql"
 NAVY = "#0B1220"
 PANEL = "#111D2E"
-BORDER = "#26384D"
-TEXT = "#DCE7F3"
-MUTED = "#94A3B8"
+PANEL_ALT = "#142238"
+BORDER = "#2B4059"
+TEXT = "#F1F5F9"
+MUTED = "#A9B8CA"
 CYAN = "#7DD3FC"
-VIOLET = "#A78BFA"
+VIOLET = "#B9A3FF"
+GREEN = "#86EFAC"
 LANGUAGE_COLORS = {
     "Python": "#3572A5",
     "JavaScript": "#F1E05A",
     "TypeScript": "#3178C6",
     "Java": "#B07219",
-    "C": "#555555",
+    "C": "#A8B9CC",
     "C++": "#F34B7D",
-    "PHP": "#4F5D95",
+    "PHP": "#8993BE",
     "HTML": "#E34C26",
     "CSS": "#563D7C",
     "Go": "#00ADD8",
@@ -32,8 +34,28 @@ LANGUAGE_COLORS = {
     "Kotlin": "#A97BFF",
     "C#": "#178600",
     "Dart": "#00B4AB",
-    "Ruby": "#701516",
+    "Ruby": "#CC342D",
     "Swift": "#F05138",
+}
+LANGUAGE_MARKS = {
+    "Python": "Py",
+    "JavaScript": "JS",
+    "TypeScript": "TS",
+    "Java": "J",
+    "C": "C",
+    "C++": "C++",
+    "PHP": "php",
+    "HTML": "5",
+    "CSS": "3",
+    "Go": "Go",
+    "Rust": "Rs",
+    "Jupyter Notebook": "Jp",
+    "Shell": "$",
+    "Kotlin": "K",
+    "C#": "C#",
+    "Dart": "D",
+    "Ruby": "Rb",
+    "Swift": "S",
 }
 
 QUERY = """
@@ -98,8 +120,8 @@ def svg_start(width, height, title):
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc">',
         f'<title id="title">{esc(title)}</title>',
         f'<desc id="desc">Live account data for GitHub user {LOGIN}, generated from the GitHub GraphQL API.</desc>',
-        '<defs><linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7DD3FC"/><stop offset="1" stop-color="#A78BFA"/></linearGradient></defs>',
-        f'<rect width="{width}" height="{height}" rx="14" fill="{NAVY}" stroke="{BORDER}"/>',
+        '<defs><linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7DD3FC"/><stop offset="1" stop-color="#B9A3FF"/></linearGradient></defs>',
+        f'<rect width="{width}" height="{height}" rx="18" fill="{NAVY}" stroke="{BORDER}"/>',
     ]
 
 def write_svg(path, parts):
@@ -109,7 +131,13 @@ def write_svg(path, parts):
         output.write("\n".join(parts) + "\n")
 
 def text(x, y, value, size=14, color=TEXT, weight=400, anchor="start"):
-    return f'<text x="{x}" y="{y}" fill="{color}" font-family="Segoe UI,Arial,sans-serif" font-size="{size}" font-weight="{weight}" text-anchor="{anchor}">{esc(value)}</text>'
+    return f'<text x="{x}" y="{y}" fill="{color}" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="{size}" font-weight="{weight}" text-anchor="{anchor}" letter-spacing="0.1">{esc(value)}</text>'
+
+def icon_badge(x, y, mark, color=CYAN, size=28):
+    return [
+        f'<rect x="{x}" y="{y}" width="{size}" height="{size}" rx="9" fill="{color}" fill-opacity="0.14" stroke="{color}" stroke-opacity="0.45"/>',
+        text(x + size / 2, y + size / 2 + 4, mark, 11, color, 800, "middle"),
+    ]
 
 def generate_stats(user, contribution):
     repos = user["repositories"]
@@ -136,45 +164,51 @@ def generate_stats(user, contribution):
         })["repositories"]
 
     values = [
-        ("PUBLIC REPOSITORIES", repo_count),
-        ("STARS EARNED", total_stars),
-        ("FORKS", total_forks),
-        ("FOLLOWERS", user["followers"]["totalCount"]),
-        ("COMMITS · LAST 365 DAYS", contribution["totalCommitContributions"]),
-        ("PULL REQUESTS", contribution["totalPullRequestContributions"]),
-        ("ISSUES", contribution["totalIssueContributions"]),
-        ("CODE REVIEWS", contribution["totalPullRequestReviewContributions"]),
+        ("REPOSITORIES", repo_count, "R", CYAN),
+        ("STARS EARNED", total_stars, "★", "#FBBF24"),
+        ("FORKS", total_forks, "⑂", VIOLET),
+        ("FOLLOWERS", user["followers"]["totalCount"], "◎", GREEN),
+        ("COMMITS · 365 DAYS", contribution["totalCommitContributions"], "C", CYAN),
+        ("PULL REQUESTS", contribution["totalPullRequestContributions"], "PR", VIOLET),
+        ("ISSUES", contribution["totalIssueContributions"], "#", GREEN),
+        ("CODE REVIEWS", contribution["totalPullRequestReviewContributions"], "✓", "#FBBF24"),
     ]
-    parts = svg_start(500, 220, "GitHub statistics")
-    parts.append(text(24, 34, "GITHUB STATISTICS", 15, CYAN, 700))
-    parts.append(text(476, 34, "ACCOUNT + 365D ACTIVITY", 10, MUTED, 600, "end"))
-    for index, (label, value) in enumerate(values):
+    parts = svg_start(620, 286, "GitHub statistics")
+    parts.append(text(28, 38, "GITHUB STATISTICS", 17, TEXT, 750))
+    parts.append(text(592, 37, "ACCOUNT OVERVIEW", 10, MUTED, 650, "end"))
+    parts.append('<rect x="28" y="52" width="564" height="2" rx="1" fill="url(#accent)"/>')
+    for index, (label, value, mark, color) in enumerate(values):
         column = index % 2
         row = index // 2
-        x = 24 + column * 238
-        y = 70 + row * 37
-        parts.append(text(x, y, f"{value:,}", 21, TEXT, 700))
-        parts.append(text(x, y + 15, label, 9, MUTED, 600))
-    parts.append(f'<rect x="24" y="194" width="452" height="3" rx="1.5" fill="{BORDER}"/>')
-    parts.append(f'<rect x="24" y="194" width="220" height="3" rx="1.5" fill="url(#accent)"/>')
+        x = 28 + column * 286
+        y = 68 + row * 49
+        parts.append(f'<rect x="{x}" y="{y}" width="270" height="41" rx="10" fill="{PANEL}" stroke="{BORDER}"/>')
+        parts.extend(icon_badge(x + 9, y + 7, mark, color, 27))
+        parts.append(text(x + 48, y + 26, f"{value:,}", 20, TEXT, 750))
+        parts.append(text(x + 254, y + 24, label, 9, MUTED, 700, "end"))
+    parts.append(text(28, 273, "Live data · owned public repositories · rolling 365-day activity", 10, MUTED, 500))
     write_svg("dist/github-stats.svg", parts)
 
     sorted_languages = sorted(languages.items(), key=lambda item: item[1], reverse=True)[:6]
     total_bytes = sum(languages.values())
-    parts = svg_start(500, 220, "Most used programming languages")
-    parts.append(text(24, 34, "MOST USED LANGUAGES", 15, CYAN, 700))
+    parts = svg_start(620, 286, "Most used programming languages")
+    parts.append(text(28, 38, "MOST USED LANGUAGES", 17, TEXT, 750))
+    parts.append(text(592, 37, "TOP 6 BY CODE SIZE", 10, MUTED, 650, "end"))
+    parts.append('<rect x="28" y="52" width="564" height="2" rx="1" fill="url(#accent)"/>')
     if not sorted_languages or total_bytes == 0:
-        parts.append(text(24, 100, "No public repository language data available", 13, MUTED))
+        parts.append(text(28, 120, "No public repository language data available", 14, MUTED))
     else:
         for index, (name, size) in enumerate(sorted_languages):
-            y = 68 + index * 24
+            y = 82 + index * 29
             percentage = size / total_bytes * 100
             color = LANGUAGE_COLORS.get(name, CYAN)
-            parts.append(text(24, y, name, 12, TEXT, 600))
-            parts.append(text(476, y, f"{percentage:.1f}%", 11, MUTED, 600, "end"))
-            parts.append(f'<rect x="24" y="{y + 7}" width="452" height="5" rx="2.5" fill="{PANEL}"/>')
-            parts.append(f'<rect x="24" y="{y + 7}" width="{452 * percentage / 100:.2f}" height="5" rx="2.5" fill="{color}"/>')
-    parts.append(text(24, 204, "Based on language bytes across owned public, non-fork repositories", 9, MUTED))
+            mark = LANGUAGE_MARKS.get(name, name[:2])
+            parts.extend(icon_badge(29, y - 17, mark, color, 22))
+            parts.append(text(62, y, name, 12, TEXT, 650))
+            parts.append(text(590, y, f"{percentage:.1f}%", 12, TEXT, 700, "end"))
+            parts.append(f'<rect x="62" y="{y + 6}" width="528" height="5" rx="2.5" fill="{PANEL_ALT}"/>')
+            parts.append(f'<rect x="62" y="{y + 6}" width="{528 * percentage / 100:.2f}" height="5" rx="2.5" fill="{color}"/>')
+    parts.append(text(28, 268, "Language byte totals · owned public, non-fork repositories", 10, MUTED, 500))
     write_svg("dist/top-languages.svg", parts)
 
 def streak_lengths(days):
@@ -205,19 +239,23 @@ def generate_streak(contribution):
     ]
     current, longest = streak_lengths(days)
     today = dt.datetime.now(ZoneInfo("Africa/Tunis"))
-    parts = svg_start(1000, 156, "GitHub contribution streak")
-    parts.append(text(28, 35, "CONTRIBUTION STREAK", 15, CYAN, 700))
-    parts.append(text(972, 35, f"UPDATED {today:%Y-%m-%d %H:%M} TUNIS", 10, MUTED, 600, "end"))
+    parts = svg_start(1000, 190, "GitHub contribution streak")
+    parts.append(text(30, 39, "CONTRIBUTION STREAK", 18, TEXT, 750))
+    parts.append(text(970, 38, f"UPDATED {today:%Y-%m-%d %H:%M} TUNIS", 10, MUTED, 600, "end"))
+    parts.append('<rect x="30" y="54" width="940" height="2" rx="1" fill="url(#accent)"/>')
     metrics = [
-        ("CURRENT STREAK", f"{current} days", CYAN),
-        ("LONGEST STREAK", f"{longest} days", VIOLET),
-        ("CONTRIBUTIONS · LAST YEAR", f"{calendar['totalContributions']:,}", TEXT),
+        ("CURRENT STREAK", f"{current}", "DAYS", CYAN, "↗"),
+        ("LONGEST STREAK", f"{longest}", "DAYS", VIOLET, "◆"),
+        ("CONTRIBUTIONS · LAST YEAR", f"{calendar['totalContributions']:,}", "TOTAL", GREEN, "✦"),
     ]
-    for index, (label, value, color) in enumerate(metrics):
-        x = 30 + index * 325
-        parts.append(f'<rect x="{x}" y="58" width="300" height="66" rx="10" fill="{PANEL}" stroke="{BORDER}"/>')
-        parts.append(text(x + 18, 88, value, 25, color, 700))
-        parts.append(text(x + 18, 108, label, 10, MUTED, 600))
+    for index, (label, value, unit, color, mark) in enumerate(metrics):
+        x = 30 + index * 320
+        parts.append(f'<rect x="{x}" y="72" width="300" height="88" rx="13" fill="{PANEL}" stroke="{BORDER}"/>')
+        parts.extend(icon_badge(x + 16, 88, mark, color, 34))
+        parts.append(text(x + 64, 119, value, 31, color, 800))
+        parts.append(text(x + 64, 140, unit, 9, MUTED, 700))
+        parts.append(text(x + 282, 112, label, 10, MUTED, 700, "end"))
+    parts.append(text(30, 180, "Daily streaks are calculated from the GitHub contribution calendar", 10, MUTED, 500))
     write_svg("dist/contribution-streak.svg", parts)
 
 now = dt.datetime.now(dt.timezone.utc)
