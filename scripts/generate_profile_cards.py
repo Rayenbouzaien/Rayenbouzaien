@@ -31,7 +31,7 @@ LANGUAGE_COLORS = {
 LANGUAGE_SLUGS = {
     "Python": "python", "JavaScript": "javascript", "TypeScript": "typescript",
     "Java": "java", "C": "c", "C++": "cplusplus", "PHP": "php",
-    "HTML": "html5", "CSS": "css3", "Go": "go", "Rust": "rust",
+    "HTML": "html5", "CSS": "css", "Go": "go", "Rust": "rust",
     "Jupyter Notebook": "jupyter", "Shell": "gnubash", "Kotlin": "kotlin",
     "C#": "csharp", "Dart": "dart", "Ruby": "ruby", "Swift": "swift",
     "Vue": "vuedotjs", "Svelte": "svelte", "Lua": "lua", "R": "r",
