@@ -30,7 +30,7 @@ LANGUAGE_COLORS = {
 }
 LANGUAGE_SLUGS = {
     "Python": "python", "JavaScript": "javascript", "TypeScript": "typescript",
-    "Java": "openjdk", "C": "c", "C++": "cplusplus", "PHP": "php",
+    "Java": "java", "C": "c", "C++": "cplusplus", "PHP": "php",
     "HTML": "html5", "CSS": "css3", "Go": "go", "Rust": "rust",
     "Jupyter Notebook": "jupyter", "Shell": "gnubash", "Kotlin": "kotlin",
     "C#": "csharp", "Dart": "dart", "Ruby": "ruby", "Swift": "swift",
@@ -104,11 +104,14 @@ def write_svg(path, parts):
 def fetch_logo(slug, color):
     url = f"https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/{slug}.svg"
     request = urllib.request.Request(url, headers={"User-Agent": "Rayenbouzaien-profile-cards"})
-    with urllib.request.urlopen(request, timeout=20) as response:
-        source = response.read().decode("utf-8")
+    try:
+        with urllib.request.urlopen(request, timeout=20) as response:
+            source = response.read().decode("utf-8")
+    except Exception as error:
+        raise RuntimeError(f"Unable to retrieve Simple Icon '{slug}' from {url}: {error}") from error
     match = re.search(r'<path[^>]*d="([^"]+)"', source)
     if not match:
-        raise RuntimeError(f"Simple Icons returned an unexpected SVG for {slug}.")
+        raise RuntimeError(f"Simple Icons returned an unexpected SVG for {slug} from {url}.")
     return match.group(1)
 
 def logo_svg(x, y, size, path, color):
