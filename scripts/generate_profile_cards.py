@@ -212,24 +212,32 @@ def generate_streak(contribution):
     days = [day for week in calendar["weeks"] for day in week["contributionDays"]]
     local_now = dt.datetime.now(ZoneInfo("Africa/Tunis"))
     current, longest = streak_lengths(days, local_now.date())
-    parts = svg_start(1000, 330, "GitHub contribution streak")
+    parts = svg_start(1000, 355, "GitHub contribution streak")
     parts.append(github_mark(34, 25, 32))
     parts.append(text(80, 49, "CONTRIBUTION STREAK", 25, TEXT, 750))
     parts.append(text(966, 47, f"UPDATED {local_now:%d %b %Y  ·  %H:%M} TUNIS", 14, MUTED, 600, "end"))
     parts.append('<rect x="34" y="68" width="932" height="3" rx="1.5" fill="url(#line)"/>')
-    items = [
-        ("CURRENT STREAK", current, "DAYS", CYAN),
-        ("LONGEST STREAK · 1 YEAR", longest, "DAYS", VIOLET),
-        ("CONTRIBUTIONS · 1 YEAR", calendar["totalContributions"], "TOTAL", GREEN),
+
+    parts.append('<rect x="350" y="91" width="300" height="190" rx="19" fill="url(#panel)" stroke="#6C5A9D" stroke-width="2"/>')
+    parts.append('<path d="M12 23c-4.8 0-8.5-3.4-8.5-8.1 0-3.1 1.5-5.3 4.1-8.1.2 2.3 1.2 3.4 2.1 4.1C10 7.4 12.1 3.8 16.2 1c-.3 4.1 1.1 6.2 3 8.5 1.6 1.9 2.3 3.5 2.3 5.5 0 4.6-3.8 8-9.5 8Z" fill="#FF9D42" opacity=".13" transform="translate(506 104) scale(5.7)"/>')
+    parts.append('<circle cx="500" cy="116" r="17" fill="#2A2440" stroke="#8C72C5"/>')
+    parts.append(text(500, 122, "#1", 17, "#E5D8FF", 800, "middle"))
+    parts.append(text(500, 157, "LONGEST STREAK", 16, MUTED, 750, "middle"))
+    parts.append(text(500, 229, f"{longest:,}", 66, "#D8C7FF", 850, "middle"))
+    parts.append(text(500, 258, "DAYS  ·  ALL-TIME IN THE LAST YEAR", 11, MUTED, 700, "middle"))
+
+    side_items = [
+        (34, "CURRENT STREAK", current, "DAYS", CYAN),
+        (670, "CONTRIBUTIONS · 1 YEAR", calendar["totalContributions"], "TOTAL", GREEN),
     ]
-    for index, (label, value, unit, color) in enumerate(items):
-        x = 34 + index * 315
-        parts.append(f'<rect x="{x}" y="96" width="296" height="170" rx="16" fill="url(#panel)" stroke="{BORDER}"/>')
-        parts.append(f'<rect x="{x + 20}" y="119" width="4" height="122" rx="2" fill="{color}"/>')
-        parts.append(text(x + 42, 145, label, 15, MUTED, 700))
-        parts.append(text(x + 42, 207, f"{value:,}", 50, color, 800))
-        parts.append(text(x + 270, 239, unit, 13, MUTED, 700, "end"))
-    parts.append(text(34, 309, "CALCULATED FROM YOUR GITHUB CONTRIBUTION CALENDAR  ·  LOCAL DATE: AFRICA/TUNIS", 12, MUTED, 600))
+    for x, label, value, unit, color in side_items:
+        parts.append(f'<rect x="{x}" y="166" width="296" height="115" rx="16" fill="url(#panel)" stroke="{BORDER}"/>')
+        parts.append(f'<rect x="{x + 18}" y="185" width="4" height="77" rx="2" fill="{color}"/>')
+        parts.append(text(x + 39, 198, label, 13, MUTED, 750))
+        parts.append(text(x + 39, 246, f"{value:,}", 42, color, 800))
+        parts.append(text(x + 273, 260, unit, 11, MUTED, 700, "end"))
+
+    parts.append(text(34, 328, "CALCULATED FROM YOUR GITHUB CONTRIBUTION CALENDAR  ·  LOCAL DATE: AFRICA/TUNIS", 12, MUTED, 600))
     write_svg("dist/contribution-streak.svg", parts)
 
 local_now = dt.datetime.now(ZoneInfo("Africa/Tunis"))
