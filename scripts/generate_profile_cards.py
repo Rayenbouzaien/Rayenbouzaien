@@ -125,15 +125,11 @@ def generate_stats(user, contribution):
     repos = user["repositories"]
     total_stars = 0
     total_forks = 0
-    languages = {}
     page = repos
     while True:
         for repository in page["nodes"]:
             total_stars += repository["stargazerCount"]
             total_forks += repository["forkCount"]
-            for edge in repository["languages"]["edges"]:
-                name = edge["node"]["name"]
-                languages[name] = languages.get(name, 0) + edge["size"]
         info = page["pageInfo"]
         if not info["hasNextPage"]:
             break
@@ -149,49 +145,49 @@ def generate_stats(user, contribution):
         ("ISSUES", contribution["totalIssueContributions"], GREEN, "07"),
         ("CODE REVIEWS", contribution["totalPullRequestReviewContributions"], AMBER, "08"),
     ]
-    parts = svg_start(1000, 340, "GitHub statistics")
-    parts.append(github_mark(34, 25, 29))
-    parts.append(text(76, 47, "GITHUB / OVERVIEW", 19, TEXT, 750))
-    parts.append(text(966, 45, f"@{LOGIN}", 12, MUTED, 600, "end"))
-    parts.append('<rect x="34" y="65" width="932" height="2" rx="1" fill="url(#line)"/>')
+    parts = svg_start(1000, 550, "GitHub statistics")
+    parts.append(github_mark(34, 24, 32))
+    parts.append(text(80, 49, "GITHUB / OVERVIEW", 25, TEXT, 750))
+    parts.append(text(966, 47, f"@{LOGIN}", 16, MUTED, 600, "end"))
+    parts.append('<rect x="34" y="68" width="932" height="3" rx="1.5" fill="url(#line)"/>')
     for index, (label, value, color, number) in enumerate(metrics):
-        col = index % 4
-        row = index // 4
-        x = 34 + col * 235
-        y = 88 + row * 116
-        parts.append(f'<rect x="{x}" y="{y}" width="219" height="98" rx="15" fill="url(#panel)" stroke="{BORDER}"/>')
-        parts.append(f'<rect x="{x}" y="{y}" width="3" height="98" rx="1.5" fill="{color}"/>')
-        parts.append(text(x + 17, y + 25, number, 10, color, 750))
-        parts.append(text(x + 17, y + 66, f"{value:,}", 29, TEXT, 750))
-        parts.append(text(x + 17, y + 85, label, 9, MUTED, 700))
-    parts.append(text(34, 322, "SOURCE: GITHUB GRAPHQL  ·  OWNED PUBLIC REPOSITORIES  ·  ROLLING 365 DAYS", 9, MUTED, 600))
+        col = index % 2
+        row = index // 2
+        x = 34 + col * 470
+        y = 91 + row * 105
+        parts.append(f'<rect x="{x}" y="{y}" width="452" height="91" rx="15" fill="url(#panel)" stroke="{BORDER}"/>')
+        parts.append(f'<rect x="{x}" y="{y}" width="4" height="91" rx="2" fill="{color}"/>')
+        parts.append(text(x + 20, y + 25, number, 13, color, 750))
+        parts.append(text(x + 20, y + 63, f"{value:,}", 34, TEXT, 750))
+        parts.append(text(x + 430, y + 58, label, 15, MUTED, 700, "end"))
+    parts.append(text(34, 535, "SOURCE: GITHUB GRAPHQL  ·  OWNED PUBLIC REPOSITORIES  ·  ROLLING 365 DAYS", 12, MUTED, 600))
     write_svg("dist/github-stats.svg", parts)
 
 def generate_languages(languages):
     ranked = sorted(languages.items(), key=lambda item: item[1], reverse=True)[:6]
     total = sum(languages.values())
-    parts = svg_start(1000, 350, "Most used programming languages")
-    parts.append(text(34, 45, "LANGUAGE DISTRIBUTION", 19, TEXT, 750))
-    parts.append(text(966, 44, "BY SOURCE-CODE SIZE", 11, MUTED, 600, "end"))
-    parts.append('<rect x="34" y="65" width="932" height="2" rx="1" fill="url(#line)"/>')
+    parts = svg_start(1000, 470, "Most used programming languages")
+    parts.append(text(34, 48, "LANGUAGE DISTRIBUTION", 25, TEXT, 750))
+    parts.append(text(966, 47, "BY SOURCE-CODE SIZE", 15, MUTED, 600, "end"))
+    parts.append('<rect x="34" y="69" width="932" height="3" rx="1.5" fill="url(#line)"/>')
     if not ranked or not total:
-        parts.append(text(34, 130, "No public repository language data available", 15, MUTED))
+        parts.append(text(34, 150, "No public repository language data available", 20, MUTED))
     else:
         for index, (name, size) in enumerate(ranked):
-            y = 111 + index * 37
+            y = 125 + index * 51
             percent = size / total * 100
             color = LANGUAGE_COLORS.get(name, CYAN)
             slug = LANGUAGE_SLUGS.get(name)
             if not slug:
                 raise RuntimeError(f"No official Simple Icons mapping configured for top language: {name}")
             path = fetch_logo(slug, color)
-            parts.append(f'<rect x="34" y="{y - 22}" width="932" height="31" rx="9" fill="#0D1727"/>')
-            parts.append(logo_svg(48, y - 15, 18, path, color))
-            parts.append(text(79, y, name, 13, TEXT, 650))
-            parts.append(text(949, y, f"{percent:.1f}%", 12, TEXT, 700, "end"))
-            parts.append(f'<rect x="250" y="{y - 10}" width="590" height="5" rx="2.5" fill="#1D2B40"/>')
-            parts.append(f'<rect x="250" y="{y - 10}" width="{590 * percent / 100:.2f}" height="5" rx="2.5" fill="{color}"/>')
-    parts.append(text(34, 328, "REAL LANGUAGE LOGOS · OWNED PUBLIC, NON-FORK REPOSITORIES · LIVE BYTE TOTALS", 9, MUTED, 600))
+            parts.append(f'<rect x="34" y="{y - 30}" width="932" height="42" rx="10" fill="#0D1727"/>')
+            parts.append(logo_svg(49, y - 22, 30, path, color))
+            parts.append(text(96, y, name, 19, TEXT, 650))
+            parts.append(text(948, y, f"{percent:.1f}%", 18, TEXT, 700, "end"))
+            parts.append(f'<rect x="315" y="{y - 9}" width="490" height="8" rx="4" fill="#1D2B40"/>')
+            parts.append(f'<rect x="315" y="{y - 9}" width="{490 * percent / 100:.2f}" height="8" rx="4" fill="{color}"/>')
+    parts.append(text(34, 448, "REAL LANGUAGE LOGOS  ·  OWNED PUBLIC, NON-FORK REPOSITORIES  ·  LIVE BYTE TOTALS", 12, MUTED, 600))
     write_svg("dist/top-languages.svg", parts)
 
 def streak_lengths(days, local_today):
@@ -216,11 +212,11 @@ def generate_streak(contribution):
     days = [day for week in calendar["weeks"] for day in week["contributionDays"]]
     local_now = dt.datetime.now(ZoneInfo("Africa/Tunis"))
     current, longest = streak_lengths(days, local_now.date())
-    parts = svg_start(1000, 250, "GitHub contribution streak")
-    parts.append(github_mark(34, 24, 27))
-    parts.append(text(74, 45, "CONTRIBUTION STREAK", 19, TEXT, 750))
-    parts.append(text(966, 44, f"UPDATED {local_now:%d %b %Y  ·  %H:%M} TUNIS", 10, MUTED, 600, "end"))
-    parts.append('<rect x="34" y="63" width="932" height="2" rx="1" fill="url(#line)"/>')
+    parts = svg_start(1000, 330, "GitHub contribution streak")
+    parts.append(github_mark(34, 25, 32))
+    parts.append(text(80, 49, "CONTRIBUTION STREAK", 25, TEXT, 750))
+    parts.append(text(966, 47, f"UPDATED {local_now:%d %b %Y  ·  %H:%M} TUNIS", 14, MUTED, 600, "end"))
+    parts.append('<rect x="34" y="68" width="932" height="3" rx="1.5" fill="url(#line)"/>')
     items = [
         ("CURRENT STREAK", current, "DAYS", CYAN),
         ("LONGEST STREAK · 1 YEAR", longest, "DAYS", VIOLET),
@@ -228,12 +224,12 @@ def generate_streak(contribution):
     ]
     for index, (label, value, unit, color) in enumerate(items):
         x = 34 + index * 315
-        parts.append(f'<rect x="{x}" y="88" width="296" height="119" rx="16" fill="url(#panel)" stroke="{BORDER}"/>')
-        parts.append(f'<rect x="{x + 18}" y="107" width="3" height="78" rx="1.5" fill="{color}"/>')
-        parts.append(text(x + 37, 124, label, 10, MUTED, 700))
-        parts.append(text(x + 37, 169, f"{value:,}", 38, color, 800))
-        parts.append(text(x + 276, 183, unit, 9, MUTED, 700, "end"))
-    parts.append(text(34, 232, "CALCULATED FROM YOUR GITHUB CONTRIBUTION CALENDAR  ·  LOCAL DATE: AFRICA/TUNIS", 9, MUTED, 600))
+        parts.append(f'<rect x="{x}" y="96" width="296" height="170" rx="16" fill="url(#panel)" stroke="{BORDER}"/>')
+        parts.append(f'<rect x="{x + 20}" y="119" width="4" height="122" rx="2" fill="{color}"/>')
+        parts.append(text(x + 42, 145, label, 15, MUTED, 700))
+        parts.append(text(x + 42, 207, f"{value:,}", 50, color, 800))
+        parts.append(text(x + 270, 239, unit, 13, MUTED, 700, "end"))
+    parts.append(text(34, 309, "CALCULATED FROM YOUR GITHUB CONTRIBUTION CALENDAR  ·  LOCAL DATE: AFRICA/TUNIS", 12, MUTED, 600))
     write_svg("dist/contribution-streak.svg", parts)
 
 local_now = dt.datetime.now(ZoneInfo("Africa/Tunis"))
