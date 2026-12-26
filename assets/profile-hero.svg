@@ -7,7 +7,7 @@
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#a8d8e8" stroke-opacity=".08" stroke-width="1"/></pattern>
     <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   </defs>
-  <rect width="1200" height="300" rx="22" fill="url(#bg)"/><rect width="1200" height="300" rx="22" fill="url(#grid)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/><rect width="1200" height="300" rx="18" fill="url(#grid)"/>
   <path d="M650 0L820 90 980 42 1200 125M700 300L820 210 1010 260 1200 180M820 90L820 210M980 42L1010 260M820 90L1010 260" fill="none" stroke="#4de2c5" stroke-opacity=".28" stroke-width="2"/>
   <g fill="#0b1b2b" stroke="url(#accent)" stroke-width="2" filter="url(#glow)">
     <circle cx="820" cy="90" r="9"/><circle cx="980" cy="42" r="7"/><circle cx="1010" cy="260" r="8"/><circle cx="820" cy="210" r="7"/><circle cx="1140" cy="150" r="10"/>
