@@ -20,15 +20,17 @@ I build network analysis and security tools in Python, explore applied cryptanal
 
 ## Featured Projects
 
-| Project | Evidence of work |
-|---|---|
-| [Netvis3d](https://github.com/Rayenbouzaien/Netvis3d) | Network traffic analysis using Python and Scapy, including TCP stream reassembly, protocol dissection, and FastAPI/WebSocket visualization. Includes automated tests and CI workflows. |
-| [Cryptanalysis Toolkit](https://github.com/Rayenbouzaien/cryptanalysis-toolkit) | Classical cipher analysis and automated solving, multilingual support, solver traces, and a C implementation. |
-| [YOPY](https://github.com/Rayenbouzaien/PRO-PFE-YOPY) | Full-stack educational platform with interactive learning features and parental-monitoring capabilities. |
+### [NetVis3D](https://github.com/Rayenbouzaien/Netvis3d)
+Network traffic analysis and visualization with Python and Scapy. Includes TCP stream reassembly, protocol dissection, and a FastAPI/WebSocket interface.
+
+### [Cryptanalysis Toolkit](https://github.com/Rayenbouzaien/cryptanalysis-toolkit)
+Classical cipher analysis and automated solving, with multilingual support, solver traces, and a C implementation.
+
+### [YOPY](https://github.com/Rayenbouzaien/PRO-PFE-YOPY)
+A full-stack educational platform with interactive learning features and parental-monitoring capabilities.
 
 ### Additional work
-
-[call_safra](https://github.com/Rayenbouzaien/call_safra) — Team project developed for Nuit de l'Info 2026: an interactive time-capsule experience with five mini-applications.
+[call_safra](https://github.com/Rayenbouzaien/call_safra) — Team project for Nuit de l'Info 2026, featuring an interactive time-capsule experience and five mini-applications.
 
 ## Technical Stack
 
@@ -44,12 +46,12 @@ I build network analysis and security tools in Python, explore applied cryptanal
 </p>
 
 <p align="center">
-  <a href="https://github.com/Rayenbouzaien/Netvis3d"><img src="https://img.shields.io/badge/Netvis3d-Network%20Analysis-0B7285?style=flat-square&logo=wireshark&logoColor=white" alt="Netvis3d project" /></a>
-  <a href="https://github.com/Rayenbouzaien/cryptanalysis-toolkit"><img src="https://img.shields.io/badge/Cryptanalysis-Toolkit-34495E?style=flat-square&logo=gnuprivacyguard&logoColor=white" alt="Cryptanalysis Toolkit project" /></a>
-  <a href="https://github.com/Rayenbouzaien/PRO-PFE-YOPY"><img src="https://img.shields.io/badge/YOPY-Education%20Platform-26734D?style=flat-square&logo=php&logoColor=white" alt="YOPY project" /></a>
+  <a href="https://github.com/Rayenbouzaien/Netvis3d">NetVis3D</a> ·
+  <a href="https://github.com/Rayenbouzaien/cryptanalysis-toolkit">Cryptanalysis Toolkit</a> ·
+  <a href="https://github.com/Rayenbouzaien/PRO-PFE-YOPY">YOPY</a>
 </p>
 
-<img src="./assets/security-focus.svg" alt="Focus areas: network security, applied cryptanalysis, and secure engineering" width="100%" />
+<img src="./assets/security-focus.svg" alt="Focus areas: network security, applied cryptanalysis, and secure engineering" width="100%" /> alt="Focus areas: network security, applied cryptanalysis, and secure engineering" width="100%" />
 
 ## Technical Skills
 
@@ -87,8 +89,7 @@ I build network analysis and security tools in Python, explore applied cryptanal
 ## GitHub Activity
 
 <p align="center">
-  <img src="./dist/github-stats.svg" alt="GitHub statistics" width="49%" />
-  <img src="./dist/top-languages.svg" alt="Most used programming languages" width="49%" />
+  <img src="./dist/github-stats.svg" alt="GitHub statistics" width="80%" />
 </p>
 
 <p align="center">
@@ -102,15 +103,3 @@ I build network analysis and security tools in Python, explore applied cryptanal
   </picture>
 </p>
 
-## Education & Languages
-
-**École Supérieure des Sciences et de la Technologie (ESST), Hammam Sousse**  
-Licence in Computer Science — Software Engineering and Information Systems  
-2025–2027 · Expected graduation: June 2027
-
-| Language | Proficiency |
-|:--|:--|
-| Arabic | Native |
-| French | C1 · Advanced |
-| English | C1 · Advanced |
-| Italian | A2 · Elementary |
