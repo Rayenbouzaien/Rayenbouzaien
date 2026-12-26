@@ -4,6 +4,7 @@
   <p>
     <a href="https://linkedin.com/in/rayen-bouzaien-299075356"><img src="https://img.shields.io/badge/LinkedIn-Contact-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="Contact on LinkedIn" /></a>
     <a href="https://github.com/Rayenbouzaien"><img src="https://img.shields.io/badge/GitHub-Profile-24292F?style=flat-square&logo=github&logoColor=white" alt="GitHub profile" /></a>
+    <a href="mailto:rayenbouzaien53@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email Rayen" /></a>
   </p>
 </div>
 
@@ -21,9 +22,7 @@
   <a href="#certificates">Certificates</a>
 </p>
 
-Computer Science student at **École Supérieure des Sciences et de la Technologie (ESST), Hammam Sousse**, graduating June 2027.
-
-I build network analysis and security tools in Python, explore applied cryptanalysis, and develop web applications. My work focuses on practical implementations supported by tests and documentation.
+I'm Rayen. I turn random thoughts into code, questionable ideas into projects, and coffee into bugs. Sometimes it even works. 🪿
 
 ## Featured Projects
 
