@@ -9,10 +9,7 @@
 </div>
 
 <div align="center">
-  <picture>
-    
-    <img src="./assets/profile-hero.svg" alt="Rayen — curious developer, cybersecurity enthusiast, and axolotl companion" width="100%" />
-  </picture>
+  <img src="./assets/banner.png" alt="Rayen — developer, cybersecurity enthusiast, and axolotl companion" width="100%" />
 </div>
 
 <p align="center">
