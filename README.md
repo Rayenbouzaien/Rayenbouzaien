@@ -3,7 +3,6 @@
 <div align="center">
   <p>
     <a href="https://linkedin.com/in/rayen-bouzaien-299075356"><img src="https://img.shields.io/badge/LinkedIn-Contact-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="Contact on LinkedIn" /></a>
-    <a href="https://github.com/Rayenbouzaien"><img src="https://img.shields.io/badge/GitHub-Profile-24292F?style=flat-square&logo=github&logoColor=white" alt="GitHub profile" /></a>
     <a href="mailto:rayenbouzaien53@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email Rayen" /></a>
   </p>
 </div>
@@ -15,8 +14,7 @@
 <p align="center">
   <a href="#featured-projects">Projects</a> ·
   <a href="#experience">Experience</a> ·
-  <a href="#technical-skills">Skills</a> ·
-  <a href="#coming-soon-project">Coming Soon</a>
+  <a href="#technical-skills">Skills</a>
 </p>
 
 I'm Rayen. I turn random thoughts into code, questionable ideas into projects, and coffee into bugs. Sometimes it even works. 🪿
@@ -44,6 +42,11 @@ A toolkit for classical cipher analysis and automated solving, with multilingual
 A full-stack educational platform with interactive learning features and parental-monitoring capabilities.
 
 [View source code →](https://github.com/Rayenbouzaien/PRO-PFE-YOPY)
+
+## Achievements
+
+- **First Prize — Vecn'a Algorithm 2.0 Hackathon**, Pristini University (2026).
+- **TryHackMe — Global Top 3%**, as displayed on my profile; ranking is dynamic.
 
 ## Experience
 
@@ -100,28 +103,9 @@ TCP/IP · IPv4 subnetting · VLAN · DNS · OWASP fundamentals · Access control
 
 FastAPI · Node.js · Laravel · MySQL · MariaDB · PostgreSQL · Docker · Git · GitHub Actions · pytest · Jest · PHPUnit
 
-## Coming Soon
-
-A few ideas are taking shape. These are planned concepts, not finished projects.
-
-### [VIRGO](https://github.com/Rayenbouzaien/virgo) — GitHub Repository Auditor
-
-A local-first, read-only tool designed to inspect selected GitHub repositories, evaluate repository configuration, and generate evidence-backed Markdown and JSON reports.
-
-**Status:** Planning and architecture documentation. The repository currently contains documentation; application implementation has not started.
-
-### More projects are hatching...
-
-The goose is still cooking up ideas. Stay tuned — the next questionable experiment is on its way. 🪿
-
-## Achievements
-
-- **First Prize — Vecn'a Algorithm 2.0 Hackathon**, Pristini University (2026).
-- **TryHackMe — Global Top 3%**, as displayed on my profile; ranking is dynamic.
-
 ## Additional Work
 
-[call_safra](https://github.com/Rayenbouzaien/call_safra) — Team project developed for Nuit de l'Info 2026, featuring an interactive time-capsule experience and five mini-applications.
+[call_safra](https://github.com/Rayenbouzaien/call_safra) — Team project developed for Nuit de l'Info 2026, featuring an interactive time-capsule experience and five mini-applications. [Live demo](https://call-safra.rayenbouzaien53.workers.dev/)
 
 ## GitHub Activity
 
