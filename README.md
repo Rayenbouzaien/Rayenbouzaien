@@ -10,8 +10,8 @@
 
 <div align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="./assets/profile-hero-mobile.svg" />
-    <img src="./assets/profile-hero.svg" alt="Rayen Bouzaien — Cybersecurity and Network Engineering" width="100%" />
+    
+    <img src="./assets/profile-hero.svg" alt="Rayen — curious developer, cybersecurity enthusiast, and axolotl companion" width="100%" />
   </picture>
 </div>
 
