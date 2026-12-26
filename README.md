@@ -2,7 +2,7 @@
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=170&color=0:0B1220,55:14243A,100:183B56&text=Rayen%20Bouzaien&fontSize=46&fontColor=EAF6FF&fontAlignY=42&desc=Cybersecurity%20%7C%20Network%20Engineering&descSize=15&descAlignY=68&descColor=9DDCF5" alt="Rayen Bouzaien — Cybersecurity and Network Engineering" />
+  <img src="./assets/profile-hero.svg" alt="Rayen Bouzaien — Cybersecurity and Network Engineering" width="100%" />
 
   <p>
     <a href="https://linkedin.com/in/rayen-bouzaien-299075356"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -29,6 +29,27 @@ I build network analysis and security tools in Python, explore applied cryptanal
 ### Additional work
 
 [call_safra](https://github.com/Rayenbouzaien/call_safra) — Team project developed for Nuit de l'Info 2026: an interactive time-capsule experience with five mini-applications.
+
+## Technical Stack
+
+<p align="center">
+  <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" alt="Python" height="42" /></a>
+  <a href="https://www.cprogramming.com/"><img src="https://skillicons.dev/icons?i=c,cpp" alt="C and C++" height="42" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js,html,css" alt="JavaScript, HTML and CSS" height="42" /></a>
+  <a href="https://www.java.com/"><img src="https://skillicons.dev/icons?i=java" alt="Java" height="42" /></a>
+  <a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" alt="Docker" height="42" /></a>
+  <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git,github" alt="Git and GitHub" height="42" /></a>
+  <a href="https://fastapi.tiangolo.com/"><img src="https://skillicons.dev/icons?i=fastapi" alt="FastAPI" height="42" /></a>
+  <a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" height="42" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Rayenbouzaien/Netvis3d"><img src="https://img.shields.io/badge/Netvis3d-Network%20Analysis-0B7285?style=flat-square&logo=wireshark&logoColor=white" alt="Netvis3d project" /></a>
+  <a href="https://github.com/Rayenbouzaien/cryptanalysis-toolkit"><img src="https://img.shields.io/badge/Cryptanalysis-Toolkit-34495E?style=flat-square&logo=gnuprivacyguard&logoColor=white" alt="Cryptanalysis Toolkit project" /></a>
+  <a href="https://github.com/Rayenbouzaien/PRO-PFE-YOPY"><img src="https://img.shields.io/badge/YOPY-Education%20Platform-26734D?style=flat-square&logo=php&logoColor=white" alt="YOPY project" /></a>
+</p>
+
+<img src="./assets/security-focus.svg" alt="Focus areas: network security, applied cryptanalysis, and secure engineering" width="100%" />
 
 ## Technical Skills
 
@@ -62,6 +83,24 @@ I build network analysis and security tools in Python, explore applied cryptanal
 - **Cisco Networking Academy:** 9 certifications.
 - **IBM & Cisco:** 15 certificates across AI, software development, and web technologies.
 - **NVIDIA:** Deep Learning training.
+
+## GitHub Activity
+
+<p align="center">
+  <img src="./dist/github-stats.svg" alt="GitHub statistics" width="49%" />
+  <img src="./dist/top-languages.svg" alt="Most used programming languages" width="49%" />
+</p>
+
+<p align="center">
+  <img src="./dist/contribution-streak.svg" alt="Contribution streak" width="70%" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./dist/github-contribution-grid-snake-dark.svg" />
+    <img src="./dist/github-contribution-grid-snake.svg" alt="Animated GitHub contribution graph" width="100%" />
+  </picture>
+</p>
 
 ## Education & Languages
 
