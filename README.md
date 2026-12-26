@@ -73,6 +73,10 @@ Licence in Computer Science — Software Engineering and Information Systems
 
 [call_safra](https://github.com/Rayenbouzaien/call_safra) — Team project developed for Nuit de l'Info 2026.
 
+### GitHub activity
+
+[Contribution history](https://github.com/Rayenbouzaien?tab=overview) · [Repositories](https://github.com/Rayenbouzaien?tab=repositories) · [Commit history](https://github.com/Rayenbouzaien?tab=overview)
+
 ### Languages
 
 - Arabic — Native
