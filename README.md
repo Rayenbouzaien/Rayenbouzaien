@@ -2,7 +2,7 @@
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=170&color=0:0B1220,55:14243A,100:183B56&text=Rayen%20Bouzaien&fontSize=46&fontColor=EAF6FF&fontAlignY=42&desc=Computer%20Science%20%7C%20Cybersecurity%20%7C%20Software%20Engineering&descSize=15&descAlignY=68&descColor=9DDCF5" alt="Rayen Bouzaien — Computer Science, Cybersecurity and Software Engineering" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=170&color=0:0B1220,55:14243A,100:183B56&text=Rayen%20Bouzaien&fontSize=46&fontColor=EAF6FF&fontAlignY=42&desc=Cybersecurity%20%7C%20Network%20Engineering%20%7C%20Software%20Engineering&descSize=15&descAlignY=68&descColor=9DDCF5" alt="Rayen Bouzaien — Cybersecurity, Network Engineering and Software Engineering" />
 
   <p>
     <a href="https://linkedin.com/in/rayen-bouzaien-299075356"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -13,32 +13,34 @@
 
 ## Profile
 
-Third-year Computer Science student at **École Supérieure des Sciences et de la Technologie (ESST), Hammam Sousse**, studying Software Engineering and Information Systems.
+Third-year Computer Science student at **École Supérieure des Sciences et de la Technologie (ESST), Hammam Sousse**, specializing in Software Engineering and Information Systems (2025–2027; expected graduation June 2027).
 
-My interests span cybersecurity, network engineering, software development, and automation. My documented experience includes GRC documentation and architecture analysis, as well as application development.
+My primary direction is **cybersecurity engineering**, with an emphasis on network traffic analysis, security tooling, and secure software. I build practical projects that connect networking, algorithms, and application engineering.
 
-- **Degree:** Licence in Computer Science — Software Engineering and Information Systems (2025–2027; expected June 2027)
-- **Cybersecurity:** TryHackMe profile-reported Global Top 3% (ranking may change)
-- **Achievement:** First Prize, Vecn'a Algorithm 2.0 Hackathon (2026)
+- **TryHackMe:** Global Top 3%, as reported on my profile (dynamic ranking).
+- **Achievement:** First Prize, Vecn'a Algorithm 2.0 Hackathon (2026).
 
-## Selected Projects
+## Featured Projects
 
-| Project | Focus |
+These projects best represent my current technical direction. Repositories contain implementation details, setup instructions, and project status.
+
+| Project | What it demonstrates |
 |---|---|
-| [Netvis3d](https://github.com/Rayenbouzaien/Netvis3d) | Python network traffic analysis, TCP stream reassembly, and real-time FastAPI/WebSocket visualization. |
-| [FUTURE — call_safra](https://github.com/Rayenbouzaien/call_safra) | Interactive time-capsule experience developed for Nuit de l'Info 2026, with five independent challenge applications. |
-| [YOPY](https://github.com/Rayenbouzaien/PRO-PFE-YOPY) | Educational web platform combining interactive learning, digital safety, parental monitoring, and rule-based behavioral analysis. |
+| [Netvis3d](https://github.com/Rayenbouzaien/Netvis3d) | **Network security and traffic analysis** — Python, Scapy, TCP stream reassembly, protocol dissection, and real-time FastAPI/WebSocket visualization. |
+| [Cryptanalysis Toolkit](https://github.com/Rayenbouzaien/cryptanalysis-toolkit) | **Applied cryptanalysis and algorithms** — classical cipher analysis, automated solving, multilingual support, and a C implementation. |
+| [YOPY](https://github.com/Rayenbouzaien/PRO-PFE-YOPY) | **Secure full-stack application development** — educational web platform with interactive learning, digital safety, parental monitoring, and rule-based behavioral analysis. |
 
-See each repository README for implementation details, setup instructions, and current project status.
+### Additional project
+
+[call_safra](https://github.com/Rayenbouzaien/call_safra) — Interactive time-capsule experience developed for Nuit de l'Info 2026, with five independent challenge applications.
 
 ## Technical Focus
 
-- **Cybersecurity & Governance:** ISO/IEC 27001, 27002, 27005 · GRC · Risk Management · ISO 19011 · OWASP · RBAC · Application Security
-- **Security Operations:** Wazuh · TheHive · Shuffle · MISP · OpenCTI · OpenSearch · Grafana · Cortex · Ollama
-- **Networking:** TCP/IP · IPv4 Subnetting · VLAN · DNS · Cisco IOS · Wireshark · Scapy · Packet Tracer
-- **Software Engineering:** Python · FastAPI · PHP · Laravel · JavaScript · React · Node.js · Java · C · C++ · HTML · CSS
-- **Databases & Data:** MySQL · MariaDB · PostgreSQL · MongoDB · Cassandra · Redis · Hadoop · HDFS
-- **DevOps & Quality:** Docker · Kubernetes · Git · GitHub Actions · n8n · Jira · Agile/Scrum · pytest · Jest · PHPUnit
+- **Network & Security:** TCP/IP · IPv4 subnetting · VLAN · DNS · Wireshark · Scapy · Cisco IOS · OWASP · RBAC · application security · GRC
+- **Security Operations & Governance:** Wazuh · TheHive · Shuffle · MISP · OpenCTI · OpenSearch · Grafana · ISO/IEC 27001, 27002, 27005 · risk management
+- **Programming & Backend:** Python · FastAPI · PHP · Laravel · JavaScript · Node.js · Java · C · C++
+- **Data & Infrastructure:** MySQL · MariaDB · PostgreSQL · MongoDB · Redis · Docker · Kubernetes · Git · GitHub Actions
+- **Testing & Workflow:** pytest · Jest · PHPUnit · n8n · Jira · Agile/Scrum
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,fastapi,php,laravel,js,react,nodejs,java,c,cpp,html,css,mysql,postgres,mongodb,redis,docker,kubernetes,git,github,bash&perline=7" alt="Technology icons" />
@@ -71,28 +73,6 @@ See each repository README for implementation details, setup instructions, and c
 - **NVIDIA:** Deep Learning training.
 - **DataCamp:** Practical learning in Docker, Kubernetes, Git, and GitHub.
 
-## Independent Project Collection
-
-I am developing a long-term collection of 13 independent projects inspired by the zodiac, each with its own concept and technical purpose. **Virgo** is the first project; **Taurus** is planned. The collection is a roadmap, not a claim that all 13 projects are complete.
-
-The [project ecosystem registry](./PROJECT-ECOSYSTEM.md) tracks confirmed project identities, known purposes, and unresolved gaps.
-
-## GitHub Activity
-
-<div align="center">
-  <img width="100%" src="./dist/github-stats.svg" alt="GitHub account statistics generated from account data" />
-  <img width="100%" src="./dist/top-languages.svg" alt="Most-used languages in owned public repositories" />
-  <img width="100%" src="./dist/contribution-streak.svg" alt="Contribution streak and yearly contribution data" />
-</div>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./dist/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./dist/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution activity graph" src="./dist/github-contribution-grid-snake.svg" />
-  </picture>
-</p>
-
 ## Education & Languages
 
 **École Supérieure des Sciences et de la Technologie (ESST), Hammam Sousse**  
@@ -105,3 +85,9 @@ Licence in Computer Science — Software Engineering and Information Systems
 | French | C1 · Advanced |
 | English | C1 · Advanced |
 | Italian | A2 · Elementary |
+
+## Independent Project Collection
+
+I am developing a long-term collection of 13 independent projects inspired by the zodiac. This is a roadmap, not a claim that all 13 projects are complete.
+
+The [project ecosystem registry](./PROJECT-ECOSYSTEM.md) tracks confirmed project identities and unresolved gaps.
