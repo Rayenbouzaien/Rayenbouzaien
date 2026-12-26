@@ -100,4 +100,4 @@ A full-stack educational platform with interactive learning features and parenta
 
 ## GitHub Activity
 
-[Contribution history](https://github.com/Rayenbouzaien?tab=overview) · [Repositories](https://github.com/Rayenbouzaien?tab=repositories)
+[Contribution activity](https://github.com/Rayenbouzaien?tab=overview#contributions) · [Repositories](https://github.com/Rayenbouzaien?tab=repositories)
