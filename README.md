@@ -19,7 +19,7 @@
   <a href="#featured-projects">Projects</a> ·
   <a href="#experience">Experience</a> ·
   <a href="#technical-skills">Skills</a> ·
-  <a href="#certificates">Certificates</a>
+  <a href="#coming-soon-project">Coming Soon</a>
 </p>
 
 I'm Rayen. I turn random thoughts into code, questionable ideas into projects, and coffee into bugs. Sometimes it even works. 🪿
@@ -71,22 +71,45 @@ A full-stack educational platform with interactive learning features and parenta
 
 ## Technical Skills
 
-- **Network & Security:** TCP/IP, IPv4 subnetting, VLAN, DNS, Wireshark, Scapy, Cisco IOS, OWASP fundamentals, access control.
-- **Security & GRC:** ISO/IEC 27001, 27002, 27005, risk assessment, Wazuh, TheHive, MISP, OpenCTI.
-- **Programming:** Python, C, C++, JavaScript, PHP, Java.
-- **Backend & Data:** FastAPI, Node.js, Laravel, MySQL, MariaDB, PostgreSQL.
-- **Engineering tools:** Git, GitHub Actions, Docker, pytest, Jest, PHPUnit.
+**Network & Security**
 
-## Certificates
+<a href="https://www.wireshark.org/"><img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark" /></a>
+<a href="https://www.kali.org/tools/scapy/"><img src="https://img.shields.io/badge/Scapy-2C3E50?style=flat-square&logo=python&logoColor=white" alt="Scapy" /></a>
+<a href="https://www.cisco.com/"><img src="https://img.shields.io/badge/Cisco-049FD9?style=flat-square&logo=cisco&logoColor=white" alt="Cisco" /></a>
+<a href="https://wazuh.com/"><img src="https://img.shields.io/badge/Wazuh-3B3B3B?style=flat-square&logo=wazuh&logoColor=white" alt="Wazuh" /></a>
+<a href="https://www.misp-project.org/"><img src="https://img.shields.io/badge/MISP-253B50?style=flat-square&logoColor=white" alt="MISP" /></a>
+<a href="https://www.opencti.io/"><img src="https://img.shields.io/badge/OpenCTI-243A5E?style=flat-square&logoColor=white" alt="OpenCTI" /></a>
 
-<details>
-<summary><strong>Certifications and training</strong></summary>
+TCP/IP · IPv4 subnetting · VLAN · DNS · OWASP fundamentals · Access control · ISO/IEC 27001/27002/27005
 
-- Cisco Networking Academy: 9 certifications.
-- IBM & Cisco: 15 certificates across AI, software development, and web technologies.
-- NVIDIA: Deep Learning training.
+**Programming**
 
-</details>
+<a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /></a>
+<a href="https://isocpp.org/"><img src="https://img.shields.io/badge/C%20%2F%20C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C and C++" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /></a>
+<a href="https://www.php.net/"><img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" /></a>
+<a href="https://www.java.com/"><img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /></a>
+
+**Backend, Data & Engineering**
+
+<a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /></a>
+<a href="https://nodejs.org/"><img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" /></a>
+<a href="https://laravel.com/"><img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" /></a>
+<a href="https://www.mysql.com/"><img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /></a>
+<a href="https://www.postgresql.org/"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /></a>
+<a href="https://www.docker.com/"><img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" /></a>
+<a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" /></a>
+<a href="https://github.com/features/actions"><img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" /></a>
+
+FastAPI · Node.js · Laravel · MySQL · MariaDB · PostgreSQL · Docker · Git · GitHub Actions · pytest · Jest · PHPUnit
+
+## Coming Soon
+
+### Certification Tracker — Planned
+
+A small project to track certification goals, learning progress, and completed training in one place.
+
+**Status:** Coming soon.
 
 ## Achievements
 
