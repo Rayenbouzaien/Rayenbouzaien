@@ -51,7 +51,7 @@ A full-stack educational platform with interactive learning features and parenta
   <a href="https://github.com/Rayenbouzaien/PRO-PFE-YOPY">YOPY</a>
 </p>
 
-<img src="./assets/security-focus.svg" alt="Focus areas: network security, applied cryptanalysis, and secure engineering" width="100%" /> alt="Focus areas: network security, applied cryptanalysis, and secure engineering" width="100%" />
+<img src="./assets/security-focus.svg" alt="Focus areas: network security, applied cryptanalysis, and secure engineering" width="100%" />
 
 ## Technical Skills
 
