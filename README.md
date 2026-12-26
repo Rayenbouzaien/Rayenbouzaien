@@ -2,135 +2,88 @@
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:0B1220,55:14243A,100:183B56&text=Rayen%20Bouzaien&fontSize=48&fontColor=EAF6FF&fontAlignY=42&desc=Computer%20Science%20%7C%20Cybersecurity%20%7C%20Software%20Engineering&descSize=16&descAlignY=68&descColor=9DDCF5" alt="Rayen Bouzaien — Computer Science, Cybersecurity and Software Engineering" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=170&color=0:0B1220,55:14243A,100:183B56&text=Rayen%20Bouzaien&fontSize=46&fontColor=EAF6FF&fontAlignY=42&desc=Computer%20Science%20%7C%20Cybersecurity%20%7C%20Software%20Engineering&descSize=15&descAlignY=68&descColor=9DDCF5" alt="Rayen Bouzaien — Computer Science, Cybersecurity and Software Engineering" />
 
   <p>
     <a href="https://linkedin.com/in/rayen-bouzaien-299075356"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="https://tryhackme.com/p/rayenbouzaien53"><img src="https://img.shields.io/badge/TryHackMe-Profile-C11111?style=flat-square&logo=tryhackme&logoColor=white" alt="TryHackMe" /></a>
-    <img src="https://img.shields.io/badge/Location-Sousse%2C%20Tunisia-14B8A6?style=flat-square&logo=googlemaps&logoColor=white" alt="Sousse, Tunisia" />
   </p>
 
 </div>
 
-## About
+## Profile
 
-Third-year Computer Science student at **École Supérieure des Sciences et de la Technologie (ESST), Hammam Sousse**, specializing in Software Engineering and Information Systems.
+Third-year Computer Science student at **École Supérieure des Sciences et de la Technologie (ESST), Hammam Sousse**, studying Software Engineering and Information Systems.
 
-My CV documents experience in **GRC documentation and architecture** and **software development**, alongside technical skills in cybersecurity, networking, automation, and application development.
+My interests span cybersecurity, network engineering, software development, and automation. My documented experience includes GRC documentation and architecture analysis, as well as application development.
 
-- 🎓 Licence in Computer Science — Software Engineering and Information Systems (**2025–2027**, expected June 2027)
-- 🛡️ TryHackMe profile: **Global Top 3%**
-- 🏆 First Prize — Vecn'a Algorithm 2.0 Hackathon, 2026
+- **Degree:** Licence in Computer Science — Software Engineering and Information Systems (2025–2027; expected June 2027)
+- **Cybersecurity:** TryHackMe profile-reported Global Top 3% (ranking may change)
+- **Achievement:** First Prize, Vecn'a Algorithm 2.0 Hackathon (2026)
+
+## Selected Projects
+
+| Project | Focus |
+|---|---|
+| [Netvis3d](https://github.com/Rayenbouzaien/Netvis3d) | Python network traffic analysis, TCP stream reassembly, and real-time FastAPI/WebSocket visualization. |
+| [FUTURE — call_safra](https://github.com/Rayenbouzaien/call_safra) | Interactive time-capsule experience developed for Nuit de l'Info 2026, with five independent challenge applications. |
+| [YOPY](https://github.com/Rayenbouzaien/PRO-PFE-YOPY) | Educational web platform combining interactive learning, digital safety, parental monitoring, and rule-based behavioral analysis. |
+
+See each repository README for implementation details, setup instructions, and current project status.
 
 ## Technical Focus
 
-### Cybersecurity & Governance
-
-ISO/IEC 27001 · ISO/IEC 27002 · ISO/IEC 27005 · Risk Management · GRC · ISO 19011 · NIST concepts · OWASP · RBAC · Application Security
-
-### Security Operations & Tools
-
-Wazuh · TheHive · Shuffle · MISP · OpenCTI · OpenSearch · Grafana · Cortex · Ollama
-
-### Networking
-
-TCP/IP · IPv4 Subnetting · VLAN · DNS · Cisco IOS · Wireshark · Scapy · Packet Tracer
-
-### Software Engineering
-
-PHP · Laravel · Python · FastAPI · JavaScript · React · Node.js · Java · C · C++ · HTML · CSS
-
-### Databases
-
-MySQL · MariaDB · PostgreSQL · MongoDB · Cassandra · Redis
-
-### Big Data & Distributed Storage
-
-Hadoop · HDFS (Hadoop Distributed File System)
-
-### DevOps, Automation & Quality
-
-Docker · Kubernetes · Git · GitHub · GitHub Actions · n8n · Jira · Agile/Scrum · pytest · Jest · PHPUnit
+- **Cybersecurity & Governance:** ISO/IEC 27001, 27002, 27005 · GRC · Risk Management · ISO 19011 · OWASP · RBAC · Application Security
+- **Security Operations:** Wazuh · TheHive · Shuffle · MISP · OpenCTI · OpenSearch · Grafana · Cortex · Ollama
+- **Networking:** TCP/IP · IPv4 Subnetting · VLAN · DNS · Cisco IOS · Wireshark · Scapy · Packet Tracer
+- **Software Engineering:** Python · FastAPI · PHP · Laravel · JavaScript · React · Node.js · Java · C · C++ · HTML · CSS
+- **Databases & Data:** MySQL · MariaDB · PostgreSQL · MongoDB · Cassandra · Redis · Hadoop · HDFS
+- **DevOps & Quality:** Docker · Kubernetes · Git · GitHub Actions · n8n · Jira · Agile/Scrum · pytest · Jest · PHPUnit
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,python,fastapi,js,react,nodejs,java,c,cpp,html,css,mysql,postgres,mongodb,redis,docker,kubernetes,git,github,bash&perline=7" alt="Technology icons" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,php,laravel,js,react,nodejs,java,c,cpp,html,css,mysql,postgres,mongodb,redis,docker,kubernetes,git,github,bash&perline=7" alt="Technology icons" />
 </p>
-
-## The 13-Project Collection
-
-Alongside my individual engineering work, I am developing a long-term collection of **13 independent projects inspired by the zodiac**. Each project will have its own concept, technical purpose, and visual identity, while contributing to a shared creative universe.
-
-**Virgo** is the first project in the collection. **Taurus** is planned as a future project, with the remaining concepts developed progressively.
-
-<details>
-<summary>Explore the 13 project concepts</summary>
-
-Aries · Taurus · Didymoi · Cancer · Leo · Virgo · Libra · Scorpio · Sagittarius · Capricorn · Aquarius · Pisces · Ophiuchus
-
-</details>
-
-This collection is a long-term initiative: the projects will be introduced as they become real, documented, and ready to share. The list represents the planned scope, not 13 completed projects.
-
-The [global project registry](./PROJECT-ECOSYSTEM.md) records confirmed project identities, known purposes, knowledge ownership, and unresolved gaps. It deliberately does not guess project-to-repository mappings or undocumented purposes.
 
 ## Experience
 
 ### L'Épi d'Or — GRC Documentation & Architecture Intern
 **August 2026**
 
-Worked on GRC documentation and technical analysis of the Deming and Mercator applications.
-
 - Analysed application architecture and data structures across PHP/Laravel, MariaDB, and React components.
-- Reviewed ISO/IEC 27001, 27002, and 27005 alignment and supporting GRC workflows.
+- Reviewed alignment with ISO/IEC 27001, 27002, and 27005 and supporting GRC workflows.
 - Documented **10 bidirectional data-exchange flows** and **106 improvement points**.
 - Investigated application issues, including HTTP 500 errors and mass-assignment risks.
-- Gained practical exposure to security operations tooling, including Wazuh, Shuffle, TheHive, MISP, OpenCTI, OpenSearch, and Grafana.
+- Gained practical exposure to Wazuh, Shuffle, TheHive, MISP, OpenCTI, OpenSearch, and Grafana.
 
 ### ClassQuiz — Software Development Intern
 **June 2026**
 
-Contributed to a customer-survey and feedback automation system.
+- Contributed to a customer-survey and feedback automation system using Node.js, Python, n8n, and Chart.js.
+- Worked on reusable survey templates, multichannel distribution, scheduled sends, dashboards, and PDF/Excel reporting.
+- Explored email and WhatsApp Business API integrations.
 
-- Worked with Node.js, Python, n8n, Chart.js, email, and WhatsApp Business API integrations.
-- Supported reusable survey templates and multiple question formats, including NPS, star ratings, free text, and multiple choice.
-- Worked on multichannel distribution, scheduled sends, dashboards, and PDF/Excel reporting.
+## Achievements & Learning
 
-## Achievements
-
-<div align="center">
-
-  <img src="https://img.shields.io/badge/TryHackMe-Global%20Top%203%25-C11111?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe global top 3 percent" />
-  <img src="https://img.shields.io/badge/Vecn'a%20Algorithm%202.0-First%20Prize-D4A72C?style=for-the-badge" alt="First Prize — Vecn'a Algorithm 2.0 Hackathon" />
-
-</div>
-
-- **First Prize — Vecn'a Algorithm 2.0 Hackathon**, Pristini University, 2026.
-- **TryHackMe — Global Top 3%** (profile-reported standing; ranking can change).
-
-## Certifications & Learning
-
+- **First Prize — Vecn'a Algorithm 2.0 Hackathon**, Pristini University (2026).
+- **TryHackMe — Global Top 3%**, as reported on my profile; standing is dynamic.
 - **Cisco Networking Academy:** 9 certifications.
 - **IBM & Cisco:** 15 additional certificates across AI, software development, and web technologies.
 - **NVIDIA:** Deep Learning training.
 - **DataCamp:** Practical learning in Docker, Kubernetes, Git, and GitHub.
 
+## Independent Project Collection
+
+I am developing a long-term collection of 13 independent projects inspired by the zodiac, each with its own concept and technical purpose. **Virgo** is the first project; **Taurus** is planned. The collection is a roadmap, not a claim that all 13 projects are complete.
+
+The [project ecosystem registry](./PROJECT-ECOSYSTEM.md) tracks confirmed project identities, known purposes, and unresolved gaps.
+
 ## GitHub Activity
 
 <div align="center">
-  <img width="100%" src="./dist/github-stats.svg" alt="GitHub account statistics generated from live account data" />
+  <img width="100%" src="./dist/github-stats.svg" alt="GitHub account statistics generated from account data" />
+  <img width="100%" src="./dist/top-languages.svg" alt="Most-used languages in owned public repositories" />
+  <img width="100%" src="./dist/contribution-streak.svg" alt="Contribution streak and yearly contribution data" />
 </div>
-
-<div align="center">
-  <img width="100%" src="./dist/top-languages.svg" alt="Most-used programming languages calculated from owned public repositories" />
-</div>
-
-<div align="center">
-  <img width="100%" src="./dist/contribution-streak.svg" alt="Current and longest contribution streak, plus yearly contributions, calculated from the GitHub contribution calendar" />
-</div>
-
-### Contribution Graph
-
-The graph below is generated and maintained by this repository's GitHub Actions workflow.
 
 <p align="center">
   <picture>
@@ -148,12 +101,7 @@ Licence in Computer Science — Software Engineering and Information Systems
 
 | Language | Proficiency |
 |:--|:--|
-| 🇹🇳 **Arabic** | Native |
-| 🇫🇷 **French** | C1 · Advanced |
-| 🇬🇧 **English** | C1 · Advanced |
-| 🇮🇹 **Italian** | A2 · Elementary |
-
----
-
-<div align="center">
-</div>
+| Arabic | Native |
+| French | C1 · Advanced |
+| English | C1 · Advanced |
+| Italian | A2 · Elementary |
