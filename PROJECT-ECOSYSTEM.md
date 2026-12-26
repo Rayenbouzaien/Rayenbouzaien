@@ -1,7 +1,7 @@
 # 13-Project Collection — Global Registry
 
-**Purpose:** Global, collection-level context for the 13 independent projects.
-**Last reviewed:** 2026-12-20
+**Purpose:** Global, collection-level context for the 13 independent projects.  
+**Last reviewed:** 2026-12-26  
 **Status:** Initial registry; intentionally incomplete where project information has not been confirmed.
 
 This document records the collection's identity and known relationships. It is not a substitute for each project's own repository, README, architecture, roadmap, or decisions.
@@ -40,11 +40,10 @@ The current 13-name set is taken from the profile README. The Gemini position is
 | Knowledge layer | Canonical location | Responsibility |
 |---|---|---|
 | Global collection context | This repository: `Rayenbouzaien/Rayenbouzaien` | Collection registry, project identities, high-level purposes, relationships, and cross-project context |
-| VIRGO internal development knowledge | `Rayenbouzaien/virgo-knowledge` | VIRGO-only decisions, PStack, architecture work, roadmap, task state, evidence, and operational history; temporary development vault |
 | VIRGO product and implementation | `Rayenbouzaien/virgo` | VIRGO requirements, architecture, source code, tests, configuration, and developer-facing documentation |
 | Each other project's own repository | To be confirmed independently | That project's authoritative product requirements, architecture, implementation, tests, and roadmap |
 
-VIRGO may consult this global registry to understand the collection. For safe operation, it should maintain only the minimum target-specific integration profile and operational evidence needed in its own system. It must not copy the entire global knowledge base into the VIRGO vault.
+VIRGO may consult this global registry to understand the collection. It should maintain only the minimum target-specific integration profile and operational evidence needed for its cross-project responsibilities.
 
 ## Repository mapping
 
@@ -66,7 +65,7 @@ When a project identity or purpose is clarified:
 2. Keep confirmed facts separate from proposals and assumptions.
 3. Add repository mappings only after verification.
 4. Update the profile README only for concise, public-facing summaries; keep operational detail here or in the project's own repository.
-5. Do not alter VIRGO's internal vault unless the change affects VIRGO's actual integration requirements or operating decisions.
+5. Do not alter project-internal knowledge unless the change affects actual integration requirements or operating decisions.
 
 ## Current gaps
 
