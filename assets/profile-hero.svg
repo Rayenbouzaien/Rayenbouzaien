@@ -1,24 +1,59 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-  <title id="title">Rayen Bouzaien — Cybersecurity and Network Engineering</title>
-  <desc id="desc">A dark technical banner with a connected network topology and security-focused identity.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07111f"/><stop offset=".55" stop-color="#10253a"/><stop offset="1" stop-color="#123b50"/></linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4de2c5"/><stop offset="1" stop-color="#61a8ff"/></linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#a8d8e8" stroke-opacity=".08" stroke-width="1"/></pattern>
-    <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-  </defs>
-  <rect width="1200" height="300" rx="18" fill="url(#bg)"/><rect width="1200" height="300" rx="18" fill="url(#grid)"/>
-  <path d="M650 0L820 90 980 42 1200 125M700 300L820 210 1010 260 1200 180M820 90L820 210M980 42L1010 260M820 90L1010 260" fill="none" stroke="#4de2c5" stroke-opacity=".28" stroke-width="2"/>
-  <g fill="#0b1b2b" stroke="url(#accent)" stroke-width="2" filter="url(#glow)">
-    <circle cx="820" cy="90" r="9"/><circle cx="980" cy="42" r="7"/><circle cx="1010" cy="260" r="8"/><circle cx="820" cy="210" r="7"/><circle cx="1140" cy="150" r="10"/>
-  </g>
-  <g transform="translate(890 100)" fill="none" stroke="url(#accent)" stroke-width="3" stroke-linejoin="round">
-    <path d="M0 18L48 0l48 18v40c0 38-24 63-48 76C24 121 0 96 0 58Z" fill="#0b1b2b" fill-opacity=".8"/>
-    <path d="M26 60l15 15 30-34" stroke-linecap="round" stroke-width="5"/>
-  </g>
-  <text x="76" y="112" fill="#dff8ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="1">RAYEN BOUZAIEN</text>
-  <text x="79" y="158" fill="#65dfcf" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" font-weight="600" letter-spacing="3">CYBERSECURITY  /  NETWORK ENGINEERING</text>
-  <text x="80" y="207" fill="#a9c5d7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17">Traffic analysis • Applied cryptanalysis • Security tooling</text>
-  <path d="M80 238H540" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
-  <text x="80" y="268" fill="#7f9caf" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12">BUILD  /  ANALYZE  /  SECURE</text>
+<title id="title">Rayen — curious developer, cybersecurity enthusiast, and professional goose enthusiast</title>
+<desc id="desc">A playful dark-purple developer desk banner with a goose mascot, axolotl companion, coding laptop, and notes about curiosity, problem solving, network security, cryptography, and quantum computing.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080b1d"/><stop offset=".55" stop-color="#17112d"/><stop offset="1" stop-color="#090d20"/></linearGradient>
+ <linearGradient id="purple" x2="1" y2="1"><stop stop-color="#d18cff"/><stop offset="1" stop-color="#7838ed"/></linearGradient>
+ <linearGradient id="pink" x2="1" y2="1"><stop stop-color="#ffb1d2"/><stop offset="1" stop-color="#df68b2"/></linearGradient>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#c8b6ff" stroke-opacity=".07"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="300" rx="18" fill="url(#bg)"/><rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+<circle cx="1080" cy="45" r="23" fill="#e3d9ff" opacity=".8"/><circle cx="1090" cy="37" r="23" fill="#11142b"/>
+<path d="M0 260Q170 240 330 268T650 258T950 264T1200 250V300H0Z" fill="#100f22" stroke="#7543c7" stroke-width="2"/>
+<!-- About panel -->
+<rect x="25" y="30" width="270" height="205" rx="14" fill="#101326" stroke="#9b64ec" stroke-width="2"/>
+<text x="48" y="65" fill="#d7a4ff" font-family="Segoe UI,Arial" font-size="23" font-weight="700">ABOUT ME</text>
+<g fill="#f0eaff" font-family="Segoe UI,Arial" font-size="16">
+ <text x="50" y="101">✓ Curious learner</text><text x="50" y="132">✓ Problem solver</text><text x="50" y="163">✓ Tech enthusiast</text><text x="50" y="194">✓ Silly goose energy</text>
+</g>
+<!-- Goose -->
+<g transform="translate(325 80)">
+ <ellipse cx="80" cy="145" rx="80" ry="54" fill="#171522" stroke="#a66bdb" stroke-width="2"/>
+ <path d="M35 148Q18 90 42 35Q60 -8 105 10Q137 25 112 66Q98 91 125 125" fill="#fff0e8" stroke="#d9b9df" stroke-width="3"/>
+ <path d="M97 42Q133 38 151 55Q128 66 99 58Z" fill="#ff9d37"/>
+ <circle cx="101" cy="31" r="5" fill="#151426"/><path d="M38 22l-4-17m21 14L53 0m17 14l3-14" stroke="#f4cf69" stroke-width="3" stroke-linecap="round"/>
+ <path d="M20 105Q83 87 143 108L154 172Q87 195 18 168Z" fill="#151522" stroke="#8b54d2" stroke-width="2"/>
+ <text x="43" y="143" fill="#d5a4ff" font-family="monospace" font-size="19" font-weight="bold">&lt;/&gt;</text>
+ <rect x="0" y="0" width="73" height="17" rx="8" fill="#111" transform="rotate(-12 0 0)"/><rect x="77" y="-15" width="58" height="17" rx="8" fill="#111" transform="rotate(8 77 -15)"/>
+</g>
+<!-- Name and tagline -->
+<text x="545" y="78" fill="#fff5ff" font-family="Segoe UI,Arial" font-size="54" font-weight="800" letter-spacing="1">Rayen</text>
+<path d="M545 91Q685 111 810 88" stroke="url(#purple)" stroke-width="5" fill="none" stroke-linecap="round"/>
+<text x="548" y="128" fill="#f0e7ff" font-family="Segoe UI,Arial" font-size="18">I turn random thoughts into code,</text>
+<text x="548" y="154" fill="#f0e7ff" font-family="Segoe UI,Arial" font-size="18">questionable ideas into projects,</text>
+<text x="548" y="180" fill="#f0e7ff" font-family="Segoe UI,Arial" font-size="18">and coffee into bugs. Sometimes it even works.</text>
+<text x="548" y="220" fill="#c78cff" font-family="Segoe UI,Arial" font-size="15" font-weight="700">BUILD • BREAK • LEARN • REPEAT</text>
+<!-- Axolotl -->
+<g transform="translate(840 177)">
+ <path d="M25 31Q-5 1 9 -12Q30 -16 39 13Q48 -18 67 -11Q81 5 57 32" fill="#f58fc4" stroke="#ffc1df" stroke-width="2"/>
+ <ellipse cx="49" cy="48" rx="54" ry="31" fill="url(#pink)" stroke="#ffc1df" stroke-width="2"/>
+ <circle cx="31" cy="42" r="3.5" fill="#30203d"/><circle cx="66" cy="42" r="3.5" fill="#30203d"/>
+ <path d="M40 55q9 9 18 0" fill="none" stroke="#7d376b" stroke-width="2" stroke-linecap="round"/>
+ <path d="M-4 51q-15 12-17 25m119-25q15 12 17 25" fill="none" stroke="#f58fc4" stroke-width="8" stroke-linecap="round"/>
+ <path d="M9 17q40-21 79 0" fill="none" stroke="#24213b" stroke-width="7"/>
+ <circle cx="49" cy="16" r="13" fill="#29233f" stroke="#b58aff" stroke-width="3"/>
+</g>
+<!-- Explore panel -->
+<rect x="1010" y="25" width="165" height="220" rx="14" fill="#101326" stroke="#9b64ec" stroke-width="2"/>
+<text x="1030" y="57" fill="#d7a4ff" font-family="Segoe UI,Arial" font-size="17" font-weight="700">EXPLORING</text>
+<g fill="#eee6ff" font-family="Segoe UI,Arial" font-size="14">
+ <text x="1030" y="91">⌁ Network security</text><text x="1030" y="124">◇ Cryptography</text><text x="1030" y="157">✧ Quantum physics</text><text x="1030" y="190">⌘ New ideas</text>
+</g>
+<text x="1030" y="222" fill="#c78cff" font-family="Segoe UI,Arial" font-size="12">STAY CURIOUS ✦</text>
+<!-- laptop -->
+<path d="M450 247L485 202H795L830 247Z" fill="#17172b" stroke="#9b64ec" stroke-width="2"/>
+<path d="M430 249H848L832 260H446Z" fill="#30274a" stroke="#9b64ec" stroke-width="1"/>
+<text x="620" y="235" fill="#b78bff" font-family="monospace" font-size="23" text-anchor="middle">&gt;_</text>
+<g fill="#e7c5ff" filter="url(#glow)"><circle cx="468" cy="24" r="2"/><circle cx="945" cy="72" r="2"/><circle cx="975" cy="260" r="2"/><circle cx="310" cy="265" r="2"/></g>
 </svg>
