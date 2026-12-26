@@ -105,11 +105,17 @@ FastAPI · Node.js · Laravel · MySQL · MariaDB · PostgreSQL · Docker · Git
 
 ## Coming Soon
 
-### Certification Tracker — Planned
+A few ideas are taking shape. These are planned concepts, not finished projects.
 
-A small project to track certification goals, learning progress, and completed training in one place.
+### [VIRGO](https://github.com/Rayenbouzaien/virgo) — GitHub Repository Auditor
 
-**Status:** Coming soon.
+A local-first, read-only tool designed to inspect selected GitHub repositories, evaluate repository configuration, and generate evidence-backed Markdown and JSON reports.
+
+**Status:** Planning and architecture documentation. The repository currently contains documentation; application implementation has not started.
+
+### More in the Workshop
+
+Other project ideas are being explored around network analysis, cybersecurity automation, and applied cryptography. Details will be added when their scope is defined.
 
 ## Achievements
 
