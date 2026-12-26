@@ -113,9 +113,9 @@ A local-first, read-only tool designed to inspect selected GitHub repositories, 
 
 **Status:** Planning and architecture documentation. The repository currently contains documentation; application implementation has not started.
 
-### More in the Workshop
+### More projects are hatching...
 
-Other project ideas are being explored around network analysis, cybersecurity automation, and applied cryptography. Details will be added when their scope is defined.
+The goose is still cooking up ideas. Stay tuned — the next questionable experiment is on its way. 🪿
 
 ## Achievements
 
